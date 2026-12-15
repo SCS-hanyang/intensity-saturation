@@ -134,7 +134,7 @@
   <p>Without guidance, saturation is mostly one-sided: an image has dark regions or bright regions. Classifier-free guidance increases coefficient magnitudes along several leading eigenvectors on average, so the saturated area grows and dark and bright regions more often appear together.</p>
   <p>For a single sample, guidance can also reduce saturation. A linear analysis of CFG splits its effect on the top eigenvector coefficient into a mean shift, which is the same for all initial noise of a class, and a variance scaling, which grows with the initial coefficient. Their combination predicts, from the class and the initial coefficient, whether saturation tends to increase or decrease.</p>
   <figure class="padded">
-    <img src="static/fig6_cfg_initial_coefficients.png" alt="Three plots of saturated area against the initial coefficient for the classes oystercatcher, skunk and ballpoint pen at several guidance weights, with image pairs below showing samples where guidance decreased or increased saturation." width="1656" height="1104">
+    <img src="static/fig6_cfg_initial_coefficients.png" alt="Three plots of saturated area against the initial coefficient for the classes oystercatcher, skunk and ballpoint pen at several guidance weights, with image pairs below showing samples where guidance decreased or increased saturation." width="1540" height="1000">
     <figcaption>Saturated area against the initial coefficient along the top eigenvector for three classes. Saturation increases more in the direction of the mean shift and less, or decreases, in the opposite direction. Image pairs compare no guidance and CFG from the same initial noise.</figcaption>
   </figure>
 </section>
