@@ -1,0 +1,72 @@
+{
+  "edm2-s": {
+    "original_file_sha256": "89bf895454aaba36bcc3819b001d79e28b9ee08b28ef71251f1071f4de5ea485",
+    "packaged_file_sha256": "e385bdf17ca58abf105b7e8d4a4cd13976f3688fa62e3e3151d91a78d26b4482",
+    "tensors_unchanged": true,
+    "tensor_sha256": {
+      "U": "47a4cb9bbbf64bff402ef2fbcdbc19171c76a041ce33cc34bdec0e9eddbcc86a",
+      "mean": "35014f456ac46adabae4777bb965bc72c5ffa812bcf86e3ad4ccb5bfb72edda9",
+      "eigenvalues": "37ef41ce1c5926727b5eac8dd47a589dbccd75e63b4e323757ce2fb7c61be7ec"
+    },
+    "statistics_samples": 50000,
+    "statistics_method": "dense population covariance, float64 SVD"
+  },
+  "edm2-xxl": {
+    "original_file_sha256": "c7a709ef1a2a6693dedb253300db7b0e1e92d790594a48f7a8034ce9357cf3d9",
+    "packaged_file_sha256": "b6751f04db2dbd57bef3c30d136b14eb8179c18467f784e5110f27b6a8c58141",
+    "tensors_unchanged": true,
+    "tensor_sha256": {
+      "U": "ef784cd5fc266a416994b463dc9dc6ca00a0ae669134621d13a98e64048976ac",
+      "mean": "61e3d02d2db6a66b258b059d412c7395703f85f1366760e3ec94cf4fca21b000",
+      "eigenvalues": "5b612b091081c55e81acbb9289e88c22eac01c12e2d7955105fcd34cf8e872e2"
+    },
+    "statistics_samples": 20000,
+    "statistics_method": "IncrementalPCA with exact streaming mean; no dense covariance",
+    "convergence": {
+      "n_samples": 20000,
+      "flat_dim": 16384,
+      "top_k": 5,
+      "sketch_rank": 20,
+      "algorithm": "IncrementalPCA with exact streaming mean; no dense covariance",
+      "converged": false,
+      "stopping_rule": {
+        "min_samples": 4096,
+        "max_samples": 20000,
+        "check_every": 2048,
+        "mean_relative_change_lte": 0.01,
+        "eigenvalue_relative_change_lte": 0.03,
+        "principal_angle_deg_lte": 5.0,
+        "required_consecutive_checks": 2
+      }
+    }
+  },
+  "dit-xl2": {
+    "original_file_sha256": "61653bab9827a9206545ac1a65cfa64616de7a1f73f24ad3faa3eb40f92e966c",
+    "packaged_file_sha256": "2347f2156a235cdb8e52b1bb40eab84ec8d6515daca43dd42c5d5006b3c1a942",
+    "tensors_unchanged": true,
+    "tensor_sha256": {
+      "U": "7ef6d21fb12bf9812a23491f9baee9ce5daa7f0804ef0a46cfb195f87fd9540b",
+      "mean": "901a8b9fa27eb1d9b4cde1fafdd1dbb1121f6dfff0b07960e2f8d9b59a6f9ead",
+      "eigenvalues": "13d7c557144de7fc42d588c44f2e9654cef64ce5e5aa14d1626ef23a987a1efd"
+    },
+    "statistics_samples": 20000,
+    "statistics_method": "IncrementalPCA with exact streaming mean; no dense covariance",
+    "convergence": {
+      "n_samples": 20000,
+      "flat_dim": 16384,
+      "top_k": 5,
+      "sketch_rank": 20,
+      "algorithm": "IncrementalPCA with exact streaming mean; no dense covariance",
+      "converged": false,
+      "stopping_rule": {
+        "min_samples": 4096,
+        "max_samples": 20000,
+        "check_every": 2048,
+        "mean_relative_change_lte": 0.01,
+        "eigenvalue_relative_change_lte": 0.03,
+        "principal_angle_deg_lte": 5.0,
+        "required_consecutive_checks": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "dinov2_shape": [
+    2,
+    1024
+  ],
+  "eca10": 0.22467079758644104,
+  "hpsv2_1_scores": [
+    0.19153085350990295,
+    0.2010282278060913
+  ],
+  "hsv_saturation": 0.5958713889122009,
+  "inception_shape": [
+    2,
+    2048
+  ],
+  "n": 2,
+  "not_for_paper_table": true,
+  "protocol": "diagnostic",
+  "comparison_with_archived_hps": {
+    "archived": [
+      0.19149982929229736,
+      0.20100137591362
+    ],
+    "absolute_difference": [
+      3.102421760559082e-05,
+      2.6851892471313477e-05
+    ]
+  }
+}

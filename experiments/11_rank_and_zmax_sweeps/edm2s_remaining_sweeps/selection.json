@@ -1,0 +1,50 @@
+{
+  "methods": {
+    "interval": {
+      "batch": 32,
+      "images_per_second": 3.023712962999666,
+      "mean_png_bytes": 451311.61328125,
+      "decode_batch": 16,
+      "png_compress_level": 1,
+      "writer_workers": 4
+    },
+    "fdg": {
+      "batch": 32,
+      "images_per_second": 1.550484117258057,
+      "mean_png_bytes": 465528.4609375,
+      "decode_batch": 16,
+      "png_compress_level": 1,
+      "writer_workers": 4
+    },
+    "epcfg": {
+      "batch": 32,
+      "images_per_second": 1.5500490710944093,
+      "mean_png_bytes": 460060.94921875,
+      "decode_batch": 16,
+      "png_compress_level": 1,
+      "writer_workers": 4
+    },
+    "rescale": {
+      "batch": 32,
+      "images_per_second": 1.5521610032595667,
+      "mean_png_bytes": 459131.8828125,
+      "decode_batch": 16,
+      "png_compress_level": 1,
+      "writer_workers": 4
+    }
+  },
+  "hardware": "a40",
+  "protocol_sha256": "c996b57d72634e76ffe7a25a2c594146bf332aedd89d4896c75a8b08e9777cf3",
+  "benchmark_sha256": {
+    "/path/to/Intensity_Saturation/major/11_rank_and_zmax_sweeps/source/edm2s_remaining_sweeps/benchmark/b32.json": "c5167c03c376cebedf0a4fae69ecd9d3342c09e9fdc77f8d7e88cb63f0050da9",
+    "/path/to/Intensity_Saturation/major/11_rank_and_zmax_sweeps/source/edm2s_remaining_sweeps/benchmark/b64.json": "e0068ad27fb13ad28e3aa0a64b6cab1a5bd47fd3ce3fcad0cc2ccd1ec697ab78",
+    "/path/to/Intensity_Saturation/major/11_rank_and_zmax_sweeps/source/edm2s_remaining_sweeps/benchmark/b128.json": "b28781e6dc384f8eab8f960cf765fca5531e4b8c8dbeb94f3f3b6e963ed6c28f"
+  },
+  "generation_hours_3gpus": 151.00553317170125,
+  "note": "Warm benchmark extrapolation, excludes evaluation, queue, model loads and one-time interval prefix preparation.",
+  "criteria": {
+    "relative_latent_rmse_max": 0.001,
+    "pixel_mean_abs_max": 0.1,
+    "pixel_max_abs_max": 3
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "pilots": [
+    {
+      "run": "pilot_cfg_w4",
+      "kind": "cfg",
+      "weight": 4.0,
+      "phi": 0.0,
+      "n_pcs": 0,
+      "z_max": null
+    },
+    {
+      "run": "pilot_rescale_phi0p5",
+      "kind": "rescale",
+      "weight": 4.0,
+      "phi": 0.5,
+      "n_pcs": 0,
+      "z_max": null
+    },
+    {
+      "run": "pilot_rescale_phi0p7",
+      "kind": "rescale",
+      "weight": 4.0,
+      "phi": 0.7,
+      "n_pcs": 0,
+      "z_max": null
+    },
+    {
+      "run": "pilot_epcfg_p45_p55",
+      "kind": "epcfg",
+      "weight": 4.0,
+      "low": 45.0,
+      "high": 55.0,
+      "n_pcs": 0,
+      "z_max": null
+    }
+  ],
+  "pilot_images_each": 5000,
+  "pilot_total": 20000,
+  "final_images_each": 50000,
+  "final_total": 200000,
+  "selection": {
+    "primary": "fd_dinov2",
+    "tie_break": [
+      "fid",
+      "prefer phi=.7"
+    ],
+    "candidates": [
+      0.5,
+      0.7
+    ],
+    "select_on": "rescale alone",
+    "pilot_noise_seed_start": 1000000
+  },
+  "ours": {
+    "r": 5,
+    "z_max": 2.5,
+    "active_steps": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ]
+  },
+  "sampler": {
+    "kind": "Heun",
+    "steps": 32,
+    "sigma_min": 0.002,
+    "sigma_max": 80.0,
+    "rho": 7.0,
+    "churn": 0
+  },
+  "batch": 32,
+  "decode_split": 16,
+  "production_shards_per_method": 3,
+  "max_concurrent_gpus": 3,
+  "metrics": {
+    "fid": "EDM2 official img512 reference",
+    "fd_dinov2": "EDM2 official img512 reference, ViT-L/14",
+    "precision_recall": "Inception 2048-d, real balanced 50k, k=3",
+    "eca10": "mean(max(f_white+f_black-0.10,0)); RGB>=249 or RGB<=6",
+    "hpsv2_1": "raw cosine, a photo of a {class_name}, torchvision ImageNet categories"
+  },
+  "output": "/path/to/outputs/generated_50k/rescale_epcfg",
+  "dependencies": {
+    "/path/to/workspace/.cache/huggingface/hub/models--laion--CLIP-ViT-H-14-laion2B-s32B-b79K/snapshots/1c2b8495b28150b8a4922ee1c8edee224c284c0c/open_clip_pytorch_model.bin": "9a78ef8e8c73fd0df621682e7a8e8eb36c6916cb3c16b291a082ecd52ab79cc4",
+    "/path/to/workspace/.cache/huggingface/hub/models--xswu--HPSv2/snapshots/697403c78157020a1ae59d23f111aa58ced35b0a/HPS_v2.1_compressed.pt": "c57a38fb4a2f7e7c15bf00da2ea377cdf165448b4dd1052a484c215a998c9837",
+    "/path/to/workspace/Linear_CFG/cfgpp_experiment/assets/real_a8910ff798a22c57c2e0d09b80a408c336b87c3cafd0165d63c516c62e31fe64.pt": "a8910ff798a22c57c2e0d09b80a408c336b87c3cafd0165d63c516c62e31fe64",
+    "/path/to/workspace/Linear_CFG/cfgpp_experiment/common.py": "d46892c80aed2b459db50e7b8ada87e084c73ad2fe6fb0bdf631512aced00b20",
+    "/path/to/workspace/Linear_CFG/cfgpp_experiment/metric_ops.py": "ccaeb1124e2e921a33047b54c85bf8bbe97098db504e273c75272bce64924ab7",
+    "/path/to/workspace/Linear_CFG/edm2/analyze_black_bg_real_edm2.py": "8959755300dff6dabe9d1b72c292b65bf4b3edb18705397e65bbfcbe817ad713",
+    "/path/to/workspace/Linear_CFG/edm2/apg_guidance.py": "33955a6e26c7544c334797d6f661054004c4669e614310c69dd533e5bf9e52b7",
+    "/path/to/workspace/Linear_CFG/edm2/edm2-img512-s-uncond/basis_0-4.pt": "89bf895454aaba36bcc3819b001d79e28b9ee08b28ef71251f1071f4de5ea485",
+    "/path/to/workspace/Linear_CFG/edm2/evaluate_hps_clipiqa.py": "bce6b121619c7ac2817c09856653395d4aa247048278e65a724a8898dc38994f",
+    "/path/to/workspace/Linear_CFG/edm2/generate_50k_variants.py": "51c998ccc0ca08f7d9b07b3972bfa257bce579fa78f9c100baf484d831fd9aa5",
+    "/path/to/workspace/Linear_CFG/edm2/metrics_common.py": "0e1b691c782d01914cccda01affcaff4c9a7639098fc3bc611ad3cb76a643b38",
+    "/path/to/workspace/Linear_CFG/edm2/pretrained/edm2-img512-s-2147483-0.070.pkl": "0e3ade56c1f406b5a13f471f3956a98677f6f43321abd4993e177e2d2e9ebcdb",
+    "/path/to/workspace/Linear_CFG/edm2/pretrained/edm2-img512-s-uncond-2147483-0.070.pkl": "5bf9e331fdb8f8bfd8ae8fc101211aeefeaf0090d5bbc1898a42a563c14ae147",
+    "/path/to/workspace/Linear_CFG/edm2/training/encoders.py": "889cd0f7f0c59beaa373f928f5aa5e83c1865595e330a32eca8daa810afba50c",
+    "~/.cache/dnnlib/diffusers/models--stabilityai--sd-vae-ft-mse/snapshots/31f26fdeee1355a5c34592e401dd41e45d25a493/config.json": "92d3dfb746fca211a2c9e019e285f8597412211728dce3c5bcf4eda0f2d62e7e",
+    "~/.cache/dnnlib/diffusers/models--stabilityai--sd-vae-ft-mse/snapshots/31f26fdeee1355a5c34592e401dd41e45d25a493/diffusion_pytorch_model.safetensors": "a1d993488569e928462932c8c38a0760b874d166399b14414135bd9c42df5815",
+    "~/.cache/dnnlib/downloads/18d9c1159d16cd4cc6adf7db0f2dd2a9_https___api.ngc.nvidia.com_v2_models_nvidia_research_stylegan3_versions_1_files_metrics_inception-2015-12-05.pkl": "a31bd1d4522101109044ec28621a5fcb591ed6115e0d58104fc013fa01ef94f7",
+    "~/.cache/dnnlib/downloads/6efa8bba1f7bc1e6779367dfaf0f0c52_https___nvlabs-fi-cdn.nvidia.com_edm2_dataset-refs_img512.pkl": "8f84ee41a03d26a365bf13f55549288f239cece68b7a51a5efa9e14f6025bc16",
+    "~/.cache/dnnlib/torch_hub/checkpoints/dinov2_vitl14_pretrain.pth": "d5383ea8f4877b2472eb973e0fd72d557c7da5d3611bd527ceeb1d7162cbf428",
+    "/path/to/Intensity_Saturation/07_regulation_benchmark/source/Linear_CFG/CFG_rescale_EP_CFG/experiment.py": "8aabdefe1b93eadfca7bb39d16309670faae858e1937475139e0a1083f52a3f5",
+    "/path/to/Intensity_Saturation/07_regulation_benchmark/source/Linear_CFG/CFG_rescale_EP_CFG/guidance.py": "e83fb9de36f001603487dbdc060e687ba426b89fdfebc89007c60232f03d9662",
+    "/path/to/Intensity_Saturation/07_regulation_benchmark/source/Linear_CFG/CFG_rescale_EP_CFG/submit.py": "3b23d484dbbdbdb328f3af97dcda9ce5593c24f3a9c463e094a65898d33da14f",
+    "/path/to/Intensity_Saturation/07_regulation_benchmark/source/Linear_CFG/CFG_rescale_EP_CFG/evaluate_dino_eca.py": "19486389b097a6825cd9cb14cdb9051b972faae380180cddec83d767cf780150",
+    "/path/to/Intensity_Saturation/07_regulation_benchmark/source/Linear_CFG/CFG_rescale_EP_CFG/prepare.py": "09228455b2aae8a3bf6a40f0438f5a7f70ac7505d6c129c64da5d4c512ccb484",
+    "/path/to/Intensity_Saturation/07_regulation_benchmark/source/Linear_CFG/CFG_rescale_EP_CFG/results.py": "f7971748be15af815e41f53df5676343ca5bb9a33c0db9a6ff88fe79ede5c950",
+    "/path/to/Intensity_Saturation/07_regulation_benchmark/source/Linear_CFG/CFG_rescale_EP_CFG/generate.py": "1fe7ca57cc3da8dc5dc7bd0659bf5a8ed14cc47b400a4186084aa567972464d1",
+    "/path/to/Intensity_Saturation/07_regulation_benchmark/source/Linear_CFG/CFG_rescale_EP_CFG/evaluate_quality.py": "3593d03535a73920a4afae3ebff019ef06a2e5f0e0e071ce90dca1e51b531b87",
+    "/path/to/Intensity_Saturation/07_regulation_benchmark/source/Linear_CFG/CFG_rescale_EP_CFG/test_guidance.py": "ac69c5de45d5a49e3b68235acf3c39cd3ffc6a02adc4756e9e8e85627cb953a3",
+    "/path/to/Intensity_Saturation/07_regulation_benchmark/source/Linear_CFG/CFG_rescale_EP_CFG/run.sh": "8d43efac3081bb477a6a6beaed718b8f839ffc39cbf4aa5492cd2a4508c0b60a",
+    "/path/to/Intensity_Saturation/07_regulation_benchmark/source/Linear_CFG/CFG_rescale_EP_CFG/manifest_pilot.csv": "2a3a4fd05f73c14e873c0a14f6852acba44c4323013499d51705b0d71e0f3252",
+    "/path/to/Intensity_Saturation/07_regulation_benchmark/source/Linear_CFG/CFG_rescale_EP_CFG/manifest_full.csv": "da66954b2ab66b10e8e68063fd434a68622766037a2b98f7cf02db5282b5661d"
+  }
+}

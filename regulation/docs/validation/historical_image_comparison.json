@@ -1,0 +1,93 @@
+[
+  {
+    "case": "edm2-s__cfg__base",
+    "index": 0,
+    "mean_absolute_pixel_difference": 0.17173131306966147,
+    "max_absolute_pixel_difference": 24.0,
+    "exact": false
+  },
+  {
+    "case": "edm2-s__cfgpp__base",
+    "index": 0,
+    "mean_absolute_pixel_difference": 0.2367986043294271,
+    "max_absolute_pixel_difference": 21.0,
+    "exact": false
+  },
+  {
+    "case": "edm2-s__cfgpp__ours",
+    "index": 0,
+    "mean_absolute_pixel_difference": 0.25698598225911456,
+    "max_absolute_pixel_difference": 33.0,
+    "exact": false
+  },
+  {
+    "case": "edm2-s__interval__base",
+    "index": 0,
+    "mean_absolute_pixel_difference": 0.16590245564778647,
+    "max_absolute_pixel_difference": 68.0,
+    "exact": false
+  },
+  {
+    "case": "edm2-s__interval__ours",
+    "index": 0,
+    "mean_absolute_pixel_difference": 0.1319732666015625,
+    "max_absolute_pixel_difference": 15.0,
+    "exact": false
+  },
+  {
+    "case": "edm2-xxl__cfgpp__base",
+    "index": 0,
+    "mean_absolute_pixel_difference": 0.11907958984375,
+    "max_absolute_pixel_difference": 17.0,
+    "exact": false
+  },
+  {
+    "case": "edm2-xxl__cfgpp__ours",
+    "index": 0,
+    "mean_absolute_pixel_difference": 0.1505915323893229,
+    "max_absolute_pixel_difference": 11.0,
+    "exact": false
+  },
+  {
+    "case": "edm2-xxl__interval__base",
+    "index": 0,
+    "mean_absolute_pixel_difference": 0.1016985575358073,
+    "max_absolute_pixel_difference": 23.0,
+    "exact": false
+  },
+  {
+    "case": "edm2-xxl__interval__ours",
+    "index": 0,
+    "mean_absolute_pixel_difference": 0.040217081705729164,
+    "max_absolute_pixel_difference": 3.0,
+    "exact": false
+  },
+  {
+    "case": "dit-xl2__cfgpp__base",
+    "index": 0,
+    "mean_absolute_pixel_difference": 1.0343983968098958,
+    "max_absolute_pixel_difference": 129.0,
+    "exact": false
+  },
+  {
+    "case": "dit-xl2__cfgpp__ours",
+    "index": 0,
+    "mean_absolute_pixel_difference": 0.407470703125,
+    "max_absolute_pixel_difference": 74.0,
+    "exact": false
+  },
+  {
+    "case": "dit-xl2__interval__base",
+    "index": 0,
+    "mean_absolute_pixel_difference": 0.08568318684895833,
+    "max_absolute_pixel_difference": 26.0,
+    "exact": false
+  },
+  {
+    "case": "dit-xl2__interval__ours",
+    "index": 0,
+    "mean_absolute_pixel_difference": 0.08286031087239583,
+    "max_absolute_pixel_difference": 12.0,
+    "exact": false
+  }
+]

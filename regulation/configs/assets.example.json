@@ -1,0 +1,29 @@
+{
+  "models": {
+    "edm2-s": {
+      "basis": "../assets/bases/edm2-s.pt",
+      "real_features": "../assets/references/edm2-s.pt",
+      "cond": "../checkpoints/edm2-img512-s-2147483-0.070.pkl",
+      "uncond": "../checkpoints/edm2-img512-s-uncond-2147483-0.070.pkl",
+      "vae": "../checkpoints/sd-vae-ft-mse"
+    },
+    "edm2-xxl": {
+      "basis": "../assets/bases/edm2-xxl.pt",
+      "real_features": "../assets/references/edm2-xxl.pt",
+      "cond": "../checkpoints/edm2-img512-xxl-0939524-0.015.pkl",
+      "uncond": "../checkpoints/edm2-img512-xs-uncond-2147483-0.015.pkl",
+      "vae": "../checkpoints/sd-vae-ft-mse"
+    },
+    "dit-xl2": {
+      "basis": "../assets/bases/dit-xl2.pt",
+      "real_features": "../assets/references/dit-xl2.pt",
+      "model": "../checkpoints/DiT-XL-2-512"
+    }
+  },
+  "evaluation": {
+    "inception": "../checkpoints/inception-2015-12-05.pkl",
+    "dino_checkpoint": "../checkpoints/dinov2_vitl14_pretrain.pth",
+    "reference_stats": "../checkpoints/img512.pkl",
+    "hps_checkpoint": "../checkpoints/HPS_v2.1_compressed.pt"
+  }
+}

@@ -1,0 +1,51 @@
+class_idx,class_name,folder,trace,top_eigenvalue
+7,"cock",class_007,3111.307,564.550
+18,"magpie",class_018,2836.890,609.679
+23,"vulture",class_023,3294.498,867.978
+39,"common iguana",class_039,2780.632,589.705
+54,"hognose snake",class_054,2454.470,534.366
+65,"sea snake",class_065,2555.499,694.714
+75,"black widow",class_075,2722.916,923.405
+84,"peacock",class_084,2607.245,477.132
+98,"red-breasted merganser",class_098,1888.258,557.995
+107,"jellyfish",class_107,3751.234,1082.928
+122,"American lobster",class_122,3828.749,808.600
+127,"white stork",class_127,2993.931,909.159
+143,"oystercatcher",class_143,2481.412,689.836
+148,"killer whale",class_148,2891.045,677.817
+161,"basset",class_161,3342.907,558.785
+170,"Irish wolfhound",class_170,2809.959,482.065
+180,"American Staffordshire terrier",class_180,2982.512,534.834
+199,"Scotch terrier",class_199,3636.930,600.712
+205,"flat-coated retriever",class_205,3363.417,575.677
+221,"Irish water spaniel",class_221,3278.810,567.669
+233,"Bouvier des Flandres",class_233,3297.728,536.046
+237,"miniature pinscher",class_237,3412.550,615.268
+250,"Siberian husky",class_250,3321.578,672.263
+258,"Samoyed",class_258,3134.921,720.024
+269,"timber wolf",class_269,2641.914,554.143
+289,"snow leopard",class_289,2430.309,444.972
+295,"American black bear",class_295,2994.608,529.329
+308,"fly",class_308,3209.512,950.198
+320,"damselfly",class_320,2353.839,669.954
+324,"cabbage butterfly",class_324,3314.865,676.724
+339,"sorrel",class_339,2646.969,466.068
+351,"hartebeest",class_351,2226.036,528.820
+361,"skunk",class_361,3351.855,791.173
+376,"proboscis monkey",class_376,2856.592,560.661
+388,"giant panda",class_388,3725.476,388.683
+392,"rock beauty",class_392,3664.393,706.651
+408,"amphibian",class_408,3328.260,693.849
+418,"ballpoint",class_418,3912.184,1333.748
+429,"baseball",class_429,3747.897,1117.829
+442,"bell cote",class_442,3617.310,825.503
+449,"boathouse",class_449,3183.000,720.100
+456,"bow",class_456,3991.316,1281.530
+475,"car mirror",class_475,4387.821,721.600
+478,"carton",class_478,3241.281,920.430
+491,"chain saw",class_491,3909.644,1050.551
+508,"computer keyboard",class_508,4016.978,1031.530
+523,"crutch",class_523,3441.343,731.323
+534,"dishwasher",class_534,3201.923,696.513
+535,"disk brake",class_535,3677.039,887.457
+555,"fire engine",class_555,3376.749,565.785

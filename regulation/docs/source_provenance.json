@@ -1,0 +1,68 @@
+[
+  {
+    "source": "Linear_CFG/edm2/analyze_black_bg_real_edm2.py",
+    "sha256": "8959755300dff6dabe9d1b72c292b65bf4b3edb18705397e65bbfcbe817ad713",
+    "symbols": [
+      "build_sigma_schedule",
+      "load_edm2_model"
+    ]
+  },
+  {
+    "source": "Linear_CFG/edm2/generate_50k_variants.py",
+    "sha256": "364c6223720c8b37fda7c4f576c36a4ac8c9a2dd37e476a28a6893bf0ae1f9b5",
+    "symbols": [
+      "make_class_labels",
+      "make_uncond_labels",
+      "make_initial_noise",
+      "sample_batch"
+    ]
+  },
+  {
+    "source": "Linear_CFG/edm2/generate_50k_variants.py",
+    "sha256": "364c6223720c8b37fda7c4f576c36a4ac8c9a2dd37e476a28a6893bf0ae1f9b5",
+    "symbols": [
+      "CubicPCDamping"
+    ]
+  },
+  {
+    "source": "Linear_CFG/edm2/apg_guidance.py",
+    "sha256": "33955a6e26c7544c334797d6f661054004c4669e614310c69dd533e5bf9e52b7",
+    "adaptation": "Shortened introductory documentation; retained operators."
+  },
+  {
+    "source": "Linear_CFG/cfgpp_lambda_stage2/generate.py",
+    "sha256": "0b90b7164078df20ba3b4cc0e7e9347ea8020816a695809f943071efe1aa0843",
+    "symbols": [
+      "edm_update",
+      "ddim_update"
+    ]
+  },
+  {
+    "source": "Linear_CFG/limited_interval/experiment.py",
+    "sha256": "3ca40ffc9f2f05168556c0f0a84b06e9257ddced83b471ad6a85004d01bfc6af",
+    "symbols": [
+      "schedule"
+    ]
+  },
+  {
+    "source": "Linear_CFG/edm2/metrics_common.py",
+    "sha256": "0e1b691c782d01914cccda01affcaff4c9a7639098fc3bc611ad3cb76a643b38",
+    "symbols": [
+      "center_crop_imagenet",
+      "ImagePathDataset",
+      "make_loader",
+      "FeatureAccumulator",
+      "kth_nn_radii",
+      "fraction_covered",
+      "precision_recall",
+      "saturation_contrast"
+    ]
+  },
+  {
+    "source": "Linear_CFG/cfgpp_lambda_stage2/metric_ops.py",
+    "sha256": "ccaeb1124e2e921a33047b54c85bf8bbe97098db504e273c75272bce64924ab7",
+    "symbols": [
+      "frechet_distance"
+    ]
+  }
+]

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Understanding Intensity Saturation in Diffusion Models through Data Covariance</title>
+<meta name="description" content="Why diffusion models produce excessively bright or dark regions, how guidance changes it, and a regulation step that reduces it.">
+<meta property="og:title" content="Understanding Intensity Saturation in Diffusion Models through Data Covariance">
+<meta property="og:description" content="Why diffusion models produce excessively bright or dark regions, how guidance changes it, and a regulation step that reduces it.">
+<meta property="og:image" content="static/fig7_regulation_examples.png">
+<style>
+  :root {
+    --bg: #fbfaf7; --surface: #ffffff; --text: #1d1d1f; --muted: #5f6368;
+    --line: #e4e1da; --accent: #b3261e; --accent-soft: #f7e6e4; --code: #f3f1ec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141414; --surface: #1d1d1d; --text: #ececec; --muted: #a3a3a3;
+      --line: #333333; --accent: #f2867e; --accent-soft: #3a211f; --code: #242424;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.65 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 72px 0 40px; text-align: center; }
+  h1 {
+    font-size: clamp(1.7rem, 4.2vw, 2.7rem); line-height: 1.2; margin: 0 auto 22px;
+    max-width: 21em; text-wrap: balance; font-weight: 600; letter-spacing: -0.01em;
+  }
+  .authors { font-size: 1.15rem; margin: 0; }
+  .affil { color: var(--muted); margin: 4px 0 26px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .btn {
+    font: 600 0.92rem/1 system-ui, -apple-system, "Segoe UI", sans-serif;
+    padding: 11px 18px; border-radius: 999px; text-decoration: none;
+    border: 1px solid var(--text); color: var(--bg); background: var(--text);
+  }
+  .btn.ghost { color: var(--text); background: transparent; border-color: var(--line); }
+  .btn.disabled { color: var(--muted); background: transparent; border: 1px dashed var(--line); cursor: default; }
+  .btn:not(.disabled):hover { opacity: 0.85; }
+  section { padding: 34px 0; border-top: 1px solid var(--line); }
+  h2 {
+    font: 700 0.82rem/1.3 system-ui, -apple-system, "Segoe UI", sans-serif;
+    letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin: 0 0 14px;
+  }
+  h3 { font-size: 1.4rem; line-height: 1.3; margin: 0 0 12px; font-weight: 600; text-wrap: balance; }
+  p { margin: 0 0 16px; max-width: 46em; }
+  figure { margin: 22px 0 6px; }
+  figure img { width: 100%; height: auto; display: block; border-radius: 6px; background: #fff; border: 1px solid var(--line); }
+  figure.padded img { padding: 14px; }
+  figcaption { color: var(--muted); font-size: 0.92rem; margin-top: 10px; max-width: 52em; }
+  .formula {
+    background: var(--code); border-radius: 6px; padding: 16px 18px; overflow-x: auto; white-space: nowrap;
+    font: 0.95rem/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace; margin: 18px 0;
+  }
+  .tablewrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font: 0.93rem/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 14px 0 8px; }
+  th, td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  th:first-child, td:first-child, th:nth-child(2), td:nth-child(2) { text-align: left; }
+  th { color: var(--muted); font-weight: 600; }
+  tr.ours td { background: var(--accent-soft); }
+  td.best { font-weight: 700; }
+
+  /* comparison slider */
+  .compare { position: relative; width: 100%; max-width: 640px; margin: 0 auto; aspect-ratio: 1; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); --pos: 50%; touch-action: pan-y; }
+  .compare img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; user-select: none; -webkit-user-drag: none; }
+  .compare .top { clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+  .compare .bar { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 2px; background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,0.35); transform: translateX(-1px); pointer-events: none; }
+  .compare .knob { position: absolute; top: 50%; left: var(--pos); width: 38px; height: 38px; margin: -19px 0 0 -19px; border-radius: 50%; background: #fff; box-shadow: 0 1px 6px rgba(0,0,0,0.45); pointer-events: none; display: grid; place-items: center; color: #1d1d1f; font: 700 14px/1 system-ui, sans-serif; }
+  .compare .tag { position: absolute; bottom: 12px; padding: 5px 10px; border-radius: 4px; background: rgba(0,0,0,0.62); color: #fff; font: 600 0.8rem/1 system-ui, sans-serif; pointer-events: none; }
+  .compare .tag.l { left: 12px; } .compare .tag.r { right: 12px; }
+  .compare input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+  .compare:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .prompt { text-align: center; font-style: italic; margin: 14px auto 12px; max-width: 34em; min-height: 3.3em; }
+  .thumbs { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .thumbs button { padding: 0; border: 2px solid transparent; border-radius: 6px; background: none; cursor: pointer; width: 62px; height: 62px; overflow: hidden; }
+  .thumbs button[aria-pressed="true"] { border-color: var(--accent); }
+  .thumbs img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  pre { background: var(--code); border-radius: 6px; padding: 16px 18px; overflow-x: auto; font: 0.85rem/1.55 ui-monospace, "SF Mono", Menlo, Consolas, monospace; margin: 0; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 60px; color: var(--muted); font-size: 0.9rem; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Understanding Intensity Saturation in Diffusion Models through Data Covariance</h1>
+  <p class="authors">Changsu Shin &nbsp;·&nbsp; Sungyoon Lee</p>
+  <p class="affil">Hanyang University</p>
+  <div class="links">
+    <span class="btn disabled" title="The paper link will be added here">Paper (coming soon)</span>
+    <a class="btn" href="https://github.com/SCS-hanyang/Intensity_Saturation">Code</a>
+    <a class="btn ghost" href="https://github.com/SCS-hanyang/Intensity_Saturation/blob/main/statistics/README.md">Class statistics</a>
+    <a class="btn ghost" href="#bibtex">BibTeX</a>
+  </div>
+</header>
+
+<section>
+  <figure class="padded">
+    <img src="static/fig7_regulation_examples.png" alt="Two rows of EDM2-XXL samples. The top row uses CFG, APG and CFG++ and shows large black or washed-out regions. The bottom row adds our regulation step and shows the same subjects with natural brightness." width="1476" height="1080">
+    <figcaption>EDM2-XXL samples with CFG, APG and CFG++ (top), and with our regulation step added (bottom). Each column pair uses the same initial noise and class labels.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Overview</h2>
+  <p>Diffusion models often produce images in which broad regions are excessively bright or dark. We call this <strong>intensity saturation</strong>. It is visible in the examples of many earlier papers, but its cause had not been identified.</p>
+  <p>We explain it through the linear dynamics of diffusion sampling. Along the leading eigenvectors of the data covariance, the coefficient of a generated image is approximately a linear function of its value in the initial noise. These eigenvectors represent broad brightness variations, so a large initial coefficient remains large in the final image. We then show how guidance changes the type and the area of saturation, and propose a regulation step that reduces excessive saturation under several guidance methods.</p>
+</section>
+
+<section>
+  <h2>Finding 1</h2>
+  <h3>Saturation is partly decided by the initial noise</h3>
+  <p>The larger the eigenvalue, the more linearly the final coefficient follows the initial one, and the more closely it matches the prediction of a linear (Gaussian) denoiser. The saturated area rises sharply with the magnitude of the initial coefficient along the top eigenvector. As a result, saturated regions can be predicted directly from the initial noise without running the network.</p>
+  <figure class="padded">
+    <img src="static/fig1_saturation_and_linearity.png" alt="Four panels: generated samples with large dark or bright regions, a plot showing linearity rising with the eigenvalue, the same samples with predicted saturated regions in red, and saturated area as a function of the initial coefficient." width="1656" height="1152">
+    <figcaption>(a) Samples generated without guidance. (b) Linearity between initial and final coefficients, and the error of the linear prediction, against the eigenvalue. (c) Saturated regions predicted from the initial noise. (d) Saturated area against the initial coefficient along the top two eigenvectors and a random direction.</figcaption>
+  </figure>
+  <figure>
+    <img src="static/saturation_prediction.png" alt="Sixteen pairs of 64 by 64 images. In each pair the left image is a generated sample and the right image is the same sample with the predicted saturated region in red." width="2100" height="1060">
+    <figcaption>More predictions on EDM ImageNet-64 samples. Left of each pair: generated sample. Right: region predicted from its initial noise, in red. On samples whose saturated area is at least 10% of the image, the prediction reaches a precision of 0.80, against 0.26 for a matched random baseline.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Finding 2</h2>
+  <h3>Guidance changes the type and the area of saturation</h3>
+  <p>Without guidance, saturation is mostly one-sided: an image has dark regions or bright regions. Classifier-free guidance increases coefficient magnitudes along several leading eigenvectors on average, so the saturated area grows and dark and bright regions more often appear together.</p>
+  <p>For a single sample, guidance can also reduce saturation. A linear analysis of CFG splits its effect on the top eigenvector coefficient into a mean shift, which is the same for all initial noise of a class, and a variance scaling, which grows with the initial coefficient. Their combination predicts, from the class and the initial coefficient, whether saturation tends to increase or decrease.</p>
+  <figure class="padded">
+    <img src="static/fig6_cfg_initial_coefficients.png" alt="Three plots of saturated area against the initial coefficient for the classes oystercatcher, skunk and ballpoint pen at several guidance weights, with image pairs below showing samples where guidance decreased or increased saturation." width="1656" height="1104">
+    <figcaption>Saturated area against the initial coefficient along the top eigenvector for three classes. Saturation increases more in the direction of the mean shift and less, or decreases, in the opposite direction. Image pairs compare no guidance and CFG from the same initial noise.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Method</h2>
+  <h3>A regulation step that damps only large coefficients</h3>
+  <p>The same coefficients that cause saturation also carry the normal brightness structure of every image, so removing them would hurt guidance. At each sampling step we instead shrink a coefficient according to how large it is relative to its reference scale:</p>
+  <div class="formula">a<sub>k</sub> &nbsp;←&nbsp; a<sub>k</sub> / sqrt( 1 + w<sub>k</sub>(σ) · z<sub>k</sub><sup>2</sup> / z<sub>max</sub><sup>2</sup> ), &nbsp;&nbsp;&nbsp; z<sub>k</sub> = a<sub>k</sub> / sqrt( λ<sub>k</sub> + σ<sup>2</sup> )</div>
+  <p>Here a<sub>k</sub> is the coefficient of the current state along the k-th leading eigenvector of the unconditional covariance, λ<sub>k</sub> is its eigenvalue and w<sub>k</sub>(σ) distributes the correction across noise levels. Small coefficients are almost unchanged. The step uses the first five eigenvectors, adds no network evaluations and works with CFG, APG, CFG++ and guidance interval.</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Model</th><th>Guidance</th><th>ECA@10 ↓</th><th>Precision ↑</th><th>HPSv2.1 ↑</th><th>FD-DINOv2 ↓</th><th>Recall ↑</th></tr></thead>
+    <tbody>
+      <tr><td>EDM2-S</td><td>CFG</td><td>8.83</td><td>0.79</td><td>24.74</td><td>94.5</td><td class="best">0.37</td></tr>
+      <tr class="ours"><td></td><td>CFG + ours</td><td class="best">6.26</td><td class="best">0.80</td><td class="best">24.94</td><td class="best">92.3</td><td>0.36</td></tr>
+      <tr><td>EDM2-XXL</td><td>CFG</td><td>3.01</td><td>0.85</td><td>24.97</td><td class="best">32.6</td><td class="best">0.49</td></tr>
+      <tr class="ours"><td></td><td>CFG + ours</td><td class="best">1.47</td><td class="best">0.87</td><td class="best">25.14</td><td>32.8</td><td>0.47</td></tr>
+      <tr><td>DiT-XL/2</td><td>CFG</td><td>8.00</td><td>0.89</td><td>25.62</td><td>96.4</td><td class="best">0.20</td></tr>
+      <tr class="ours"><td></td><td>CFG + ours</td><td class="best">4.89</td><td class="best">0.91</td><td class="best">26.05</td><td class="best">93.8</td><td>0.19</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p style="color:var(--muted);font-size:0.92rem">ImageNet 512×512, 50,000 images per setting. ECA@10 is the average image area saturated beyond 10% of the image, times 100. Results for APG, CFG++ and guidance interval are in the paper and the repository. Recall decreases slightly, a trade-off the paper examines.</p>
+</section>
+
+<section>
+  <h2>Text-to-image</h2>
+  <h3>Stable Diffusion 3.5 Medium</h3>
+  <p>The same step applies to a rectified-flow text-to-image model. On 30,000 MS-COCO captions it lowers ECA@10 from 0.96 to 0.51 while FID, precision, recall and HPSv2.1 stay level or improve slightly. Drag the handle to compare.</p>
+  <div class="compare" id="compare">
+    <img id="imgOurs" src="static/sd35_10970_cfg_ours.jpg" alt="Image generated with CFG and our regulation step" width="768" height="768">
+    <img id="imgCfg" class="top" src="static/sd35_10970_cfg.jpg" alt="Image generated with CFG only" width="768" height="768">
+    <div class="bar"></div><div class="knob" aria-hidden="true">↔</div>
+    <span class="tag l">CFG</span><span class="tag r">CFG + ours</span>
+    <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Position of the divider between the CFG image and the image with our regulation step">
+  </div>
+  <p class="prompt" id="prompt"></p>
+  <div class="thumbs" id="thumbs"></div>
+</section>
+
+<section id="bibtex">
+  <h2>BibTeX</h2>
+<pre>@article{shin2026intensity,
+  title   = {Understanding Intensity Saturation in Diffusion Models through Data Covariance},
+  author  = {Shin, Changsu and Lee, Sungyoon},
+  year    = {2026},
+  note    = {Preprint}
+}</pre>
+</section>
+
+<footer>
+  Code and statistics: <a href="https://github.com/SCS-hanyang/Intensity_Saturation">github.com/SCS-hanyang/Intensity_Saturation</a>. Images on this page were generated with EDM, EDM2 and Stable Diffusion 3.5 Medium. Text prompts are MS-COCO captions, shown verbatim.
+</footer>
+</div>
+
+<script>
+const EXAMPLES = [
+  [10970, "A desk containing a desktop and laptop computers."],
+  [5134, "A person looking at a train going by."],
+  [14552, "A man with a silly look playing a game with remote controllers."],
+  [3892, "A woman wearing a creepy mask standing next to a child."],
+  [8057, "A picture of a cell phone Calculator and a computer."],
+  [10490, "A crows of people standing outside of a train."],
+  [7158, "a male and female a cake and a candle"],
+  [6052, "A train with lights on traveling on train tracks."],
+  [7443, "A dark skinned woman posses beneath an umbrella."],
+  [20663, "basketball players walking across a court with their coach"]
+];
+const pad = n => String(n).padStart(5, "0");
+const compare = document.getElementById("compare");
+const slider = compare.querySelector("input");
+const thumbs = document.getElementById("thumbs");
+slider.addEventListener("input", () => compare.style.setProperty("--pos", slider.value + "%"));
+function show(i) {
+  const [index, prompt] = EXAMPLES[i];
+  document.getElementById("imgCfg").src = `static/sd35_${pad(index)}_cfg.jpg`;
+  document.getElementById("imgOurs").src = `static/sd35_${pad(index)}_cfg_ours.jpg`;
+  document.getElementById("prompt").textContent = "“" + prompt + "”";
+  [...thumbs.children].forEach((b, j) => b.setAttribute("aria-pressed", j === i ? "true" : "false"));
+}
+EXAMPLES.forEach(([index, prompt], i) => {
+  const b = document.createElement("button");
+  b.type = "button"; b.title = prompt; b.setAttribute("aria-label", "Show example: " + prompt);
+  const im = document.createElement("img");
+  im.src = `static/sd35_${pad(index)}_cfg.jpg`; im.alt = "";
+  b.appendChild(im); b.addEventListener("click", () => show(i)); thumbs.appendChild(b);
+});
+show(0);
+</script>
+</body>
+</html>

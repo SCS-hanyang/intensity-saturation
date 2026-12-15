@@ -1,0 +1,38 @@
+\begin{table}[t]
+\centering
+\caption{Evaluation using 50,000 generated images per configuration. Bold values indicate improvements at the displayed precision over the corresponding baseline.}
+\label{tab:method_evaluation}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.02}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+& \multicolumn{2}{c}{CFG} & \multicolumn{2}{c}{APG} & \multicolumn{2}{c}{CFG++} & \multicolumn{2}{c}{guidance interval} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Metric & Base & + ours & Base & + ours & Base & + ours & Base & + ours \\
+\midrule
+\multicolumn{9}{l}{\textbf{EDM2-S} ($w=4$)} \\
+ECA@10 $\downarrow$ & 8.83 & \textbf{6.26} & 2.24 & \textbf{0.84} & 9.66 & \textbf{6.82} & 3.56 & \textbf{2.10} \\
+HSV sat. $\downarrow$ & 0.44 & \textbf{0.42} & 0.32 & \textbf{0.29} & 0.46 & \textbf{0.44} & 0.38 & \textbf{0.36} \\
+Precision $\uparrow$ & 0.79 & \textbf{0.80} & 0.83 & \textbf{0.84} & 0.81 & \textbf{0.82} & 0.80 & \textbf{0.81} \\
+HPSv2.1 $\uparrow$ & 24.74 & \textbf{24.94} & 23.85 & \textbf{23.95} & 24.50 & \textbf{24.76} & 24.60 & \textbf{24.68} \\
+FD$_{\mathrm{DINOv2}}$ $\downarrow$ & 94.5 & \textbf{92.3} & 66.3 & 68.5 & 108.0 & \textbf{102.9} & 55.4 & 55.7 \\
+Recall $\uparrow$ & 0.37 & 0.36 & 0.49 & 0.47 & 0.29 & 0.29 & 0.49 & 0.48 \\
+\midrule
+\multicolumn{9}{l}{\textbf{EDM2-XXL} ($w=2$)} \\
+ECA@10 $\downarrow$ & 3.01 & \textbf{1.47} & 1.77 & \textbf{0.61} & 3.25 & \textbf{1.63} & 2.01 & \textbf{0.94} \\
+HSV sat. $\downarrow$ & 0.37 & \textbf{0.34} & 0.32 & \textbf{0.29} & 0.38 & \textbf{0.35} & 0.33 & \textbf{0.31} \\
+Precision $\uparrow$ & 0.85 & \textbf{0.87} & 0.78 & \textbf{0.79} & 0.87 & \textbf{0.88} & 0.80 & \textbf{0.81} \\
+HPSv2.1 $\uparrow$ & 24.97 & \textbf{25.14} & 23.36 & \textbf{23.52} & 24.49 & \textbf{24.65} & 24.03 & \textbf{24.12} \\
+FD$_{\mathrm{DINOv2}}$ $\downarrow$ & 32.6 & 32.8 & 44.7 & 46.0 & 50.8 & \textbf{48.7} & 32.2 & 32.2 \\
+Recall $\uparrow$ & 0.49 & 0.47 & 0.60 & 0.58 & 0.40 & 0.39 & 0.58 & 0.57 \\
+\midrule
+\multicolumn{9}{l}{\textbf{DiT-XL/2} ($w=4$)} \\
+ECA@10 $\downarrow$ & 8.00 & \textbf{4.89} & 5.73 & \textbf{3.17} & 5.01 & \textbf{2.97} & 3.64 & \textbf{1.15} \\
+HSV sat. $\downarrow$ & 0.45 & \textbf{0.44} & 0.42 & \textbf{0.40} & 0.42 & \textbf{0.40} & 0.38 & \textbf{0.35} \\
+Precision $\uparrow$ & 0.89 & \textbf{0.91} & 0.88 & \textbf{0.89} & 0.88 & \textbf{0.90} & 0.65 & 0.65 \\
+HPSv2.1 $\uparrow$ & 25.62 & \textbf{26.05} & 25.03 & \textbf{25.38} & 25.72 & \textbf{25.98} & 22.47 & \textbf{22.58} \\
+FD$_{\mathrm{DINOv2}}$ $\downarrow$ & 96.4 & \textbf{93.8} & 64.4 & \textbf{62.2} & 76.19 & 76.59 & 83.3 & 85.7 \\
+Recall $\uparrow$ & 0.20 & 0.19 & 0.32 & 0.31 & 0.26 & 0.25 & 0.64 & 0.64 \\
+\bottomrule
+\end{tabular}
+\end{table}

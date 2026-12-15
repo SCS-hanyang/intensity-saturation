@@ -1,0 +1,31 @@
+{
+  "model": "stabilityai/stable-diffusion-3.5-medium",
+  "latent_shape": [
+    16,
+    128,
+    128
+  ],
+  "flat_dim": 262144,
+  "num_eigenvectors": 5,
+  "eigenvalues": [
+    27708.509765625,
+    9192.404296875,
+    8088.64990234375,
+    5964.31591796875,
+    4139.201171875
+  ],
+  "estimated_from": "20,000 unconditional (empty-prompt) samples, seeds 0-19999, guidance scale 1, FlowMatchEuler 40 steps, 1024x1024; clean latents in the pipeline latent coordinates",
+  "estimator": {
+    "kind": "randomized leading eigensystem",
+    "rank": 6,
+    "oversample": 8,
+    "power_iters": 2,
+    "projection_seed": 1234
+  },
+  "convergence_note": "Stability checks between the 10k and 20k estimates: principal angles of the top-5 subspace are 0.67, 1.08, 1.14, 1.88 and 9.33 degrees; eigenvalue relative changes are below 3.6%.",
+  "tensors": {
+    "U": "(262144, 5) float32, orthonormal columns",
+    "mean": "(262144,) float32",
+    "eigenvalues": "(5,) float32"
+  }
+}

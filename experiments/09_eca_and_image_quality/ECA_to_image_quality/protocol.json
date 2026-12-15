@@ -1,0 +1,36 @@
+{
+  "torch": "2.13.0+cu130",
+  "numpy": "2.5.2",
+  "device": "NVIDIA A40",
+  "precision_k": 3,
+  "real_n": 50000,
+  "tf32": false,
+  "eca_threshold": 0.1,
+  "tie_break_seed": 20260923,
+  "subset_fractions": [
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    1.0
+  ],
+  "cubic_z_max": 2,
+  "hps_scale": "raw cosine similarity",
+  "delta_direction": "cubic minus baseline",
+  "inception_score": {
+    "splits": 10,
+    "shuffle_seed": 0,
+    "probabilities": "StyleGAN Inception 1008-way no_output_bias; reconstructed from cached pool features",
+    "global_score_also_saved": true
+  },
+  "hsv_saturation": {
+    "definition": "HSV S=(max RGB-min RGB)/max RGB per pixel, zero if max=0; mean over native-resolution pixels then selected images",
+    "scale": [
+      0,
+      1
+    ],
+    "delta": "cubic minus baseline; no intrinsic better direction"
+  }
+}

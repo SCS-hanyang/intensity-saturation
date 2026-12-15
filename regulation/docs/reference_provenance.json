@@ -1,0 +1,1010 @@
+[
+  {
+    "case": "edm2-s__cfg__base",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfg__base",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfg__base",
+    "metric": "precision",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k/cfg_only/distribution.json",
+    "source_file_sha256": "c944d19a5a105c028d2a8ca14afc2efca5fb2d963afc24bb156963e85a788bce",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfg__base",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k/cfg_only/hps.json",
+    "source_file_sha256": "ea105e38292416a776f87909beff62878923c27625dba322c09b8ccab956ff24",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfg__base",
+    "metric": "fd_dinov2",
+    "source_label": "model_performance_IS_FD_DINO/results/generated_50k__cfg_only.json",
+    "source_file_sha256": "b2ca1a48810f9075fc046a9b5ef5dbdd59195da1c20a906cb11308995492d122",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfg__base",
+    "metric": "recall",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k/cfg_only/distribution.json",
+    "source_file_sha256": "c944d19a5a105c028d2a8ca14afc2efca5fb2d963afc24bb156963e85a788bce",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfg__ours",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfg__ours",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfg__ours",
+    "metric": "precision",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k/cfg_cubic_z2/distribution.json",
+    "source_file_sha256": "4c33d547ae93026db4ecc4358277b04cc436abbe7b48617cfff39d0bbe862e13",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfg__ours",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k/cfg_cubic_z2/hps.json",
+    "source_file_sha256": "8ca7b6b517bc43d62139653af46f17460a2f412867944faf29e1b3c88dc6d5fd",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfg__ours",
+    "metric": "fd_dinov2",
+    "source_label": "model_performance_IS_FD_DINO/results/generated_50k__cfg_cubic_z2.json",
+    "source_file_sha256": "150eb751eebbfaa7ba3b2ec8dbbbac3285bd5a873b78a368f952242793aa0c2e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfg__ours",
+    "metric": "recall",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k/cfg_cubic_z2/distribution.json",
+    "source_file_sha256": "4c33d547ae93026db4ecc4358277b04cc436abbe7b48617cfff39d0bbe862e13",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__apg__base",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__apg__base",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__apg__base",
+    "metric": "precision",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k/apg_only/distribution.json",
+    "source_file_sha256": "165ac991b085bd4662f7958bf808579186a22ea94742c6eac2f2318ea2d39cf1",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__apg__base",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k/apg_only/hps.json",
+    "source_file_sha256": "7103a5e4e9dd515000160652612afb20989d512b45d455b79942fd8802bf8a24",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__apg__base",
+    "metric": "fd_dinov2",
+    "source_label": "model_performance_IS_FD_DINO/results/generated_50k__apg_only.json",
+    "source_file_sha256": "9d06530dd84e1b948391e101e3fd10b21ce269782e6280394eb356a716aae9e2",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__apg__base",
+    "metric": "recall",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k/apg_only/distribution.json",
+    "source_file_sha256": "165ac991b085bd4662f7958bf808579186a22ea94742c6eac2f2318ea2d39cf1",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__apg__ours",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__apg__ours",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__apg__ours",
+    "metric": "precision",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k/apg_cubic_z2/distribution.json",
+    "source_file_sha256": "12db052d0063b83a7fb1f60d65fbc95308da15168267dbab696d8d0065f01dc3",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__apg__ours",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k/apg_cubic_z2/hps.json",
+    "source_file_sha256": "a0fecfa3a0efcd47a881e85fe8ca27f9997a450f6a5ae7861cb5ec4cc515e46f",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__apg__ours",
+    "metric": "fd_dinov2",
+    "source_label": "model_performance_IS_FD_DINO/results/generated_50k__apg_cubic_z2.json",
+    "source_file_sha256": "38319bfbdc509089b6c2bc69c026660cc02909588cb837d13cf8ed011a10fb34",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__apg__ours",
+    "metric": "recall",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k/apg_cubic_z2/distribution.json",
+    "source_file_sha256": "12db052d0063b83a7fb1f60d65fbc95308da15168267dbab696d8d0065f01dc3",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfgpp__base",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfgpp__base",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfgpp__base",
+    "metric": "precision",
+    "source_label": "generated_50k/cfgpp_lam1p22/metrics_50k.json",
+    "source_file_sha256": "885688bcb867c799bd4fb04c1c1563eb426ed53e3c90a06ad21376a4e0258a48",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfgpp__base",
+    "metric": "hpsv2_1",
+    "source_label": "generated_50k/cfgpp_lam1p22/metrics_50k.json",
+    "source_file_sha256": "885688bcb867c799bd4fb04c1c1563eb426ed53e3c90a06ad21376a4e0258a48",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfgpp__base",
+    "metric": "fd_dinov2",
+    "source_label": "model_performance_IS_FD_DINO/results/generated_50k__cfgpp_lam1p22.json",
+    "source_file_sha256": "33752ff9bc61cbe55ecd3aae8499d3d701163ed41bf882ba38e5e0899e6c200b",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfgpp__base",
+    "metric": "recall",
+    "source_label": "generated_50k/cfgpp_lam1p22/metrics_50k.json",
+    "source_file_sha256": "885688bcb867c799bd4fb04c1c1563eb426ed53e3c90a06ad21376a4e0258a48",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfgpp__ours",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfgpp__ours",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfgpp__ours",
+    "metric": "precision",
+    "source_label": "generated_50k/cfgpp_lam1p22_cubic_z2/metrics_50k.json",
+    "source_file_sha256": "e3e7f30a9b4f983fff38748eca73ddcb00c72ab3a5045bbbb5781fc7c78820ae",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfgpp__ours",
+    "metric": "hpsv2_1",
+    "source_label": "generated_50k/cfgpp_lam1p22_cubic_z2/metrics_50k.json",
+    "source_file_sha256": "e3e7f30a9b4f983fff38748eca73ddcb00c72ab3a5045bbbb5781fc7c78820ae",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfgpp__ours",
+    "metric": "fd_dinov2",
+    "source_label": "model_performance_IS_FD_DINO/results/generated_50k__cfgpp_lam1p22_cubic_z2.json",
+    "source_file_sha256": "b5377bc9651225ba36f1846fa0b7e94fd33024129d2f64f01709bbd354cb1ce2",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__cfgpp__ours",
+    "metric": "recall",
+    "source_label": "generated_50k/cfgpp_lam1p22_cubic_z2/metrics_50k.json",
+    "source_file_sha256": "e3e7f30a9b4f983fff38748eca73ddcb00c72ab3a5045bbbb5781fc7c78820ae",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__interval__base",
+    "metric": "eca10",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-s__limited/core.json",
+    "source_file_sha256": "b76b5c5decadbeb4a4fc166fc8b9dcc2e6aea16bc6c6ae063bb2423922a6d451",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__interval__base",
+    "metric": "hsv_saturation",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-s__limited/core.json",
+    "source_file_sha256": "b76b5c5decadbeb4a4fc166fc8b9dcc2e6aea16bc6c6ae063bb2423922a6d451",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__interval__base",
+    "metric": "precision",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-s__limited/core.json",
+    "source_file_sha256": "b76b5c5decadbeb4a4fc166fc8b9dcc2e6aea16bc6c6ae063bb2423922a6d451",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__interval__base",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-s__limited/hps.json",
+    "source_file_sha256": "46109759d1f61dc4db9523a7d00d9681bb32f368d361f7e2961e0f6da0ab89b5",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__interval__base",
+    "metric": "fd_dinov2",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-s__limited/dino.json",
+    "source_file_sha256": "94af94b5a3573004a98381d81c7a20db65399ffc1019e7399b060312bb94c27d",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__interval__base",
+    "metric": "recall",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-s__limited/core.json",
+    "source_file_sha256": "b76b5c5decadbeb4a4fc166fc8b9dcc2e6aea16bc6c6ae063bb2423922a6d451",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__interval__ours",
+    "metric": "eca10",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-s__limited_ours/core.json",
+    "source_file_sha256": "17816cdeb9db56489c6dd9af095228c76ffbe50d2da5fb33934796015d90c2b8",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__interval__ours",
+    "metric": "hsv_saturation",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-s__limited_ours/core.json",
+    "source_file_sha256": "17816cdeb9db56489c6dd9af095228c76ffbe50d2da5fb33934796015d90c2b8",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__interval__ours",
+    "metric": "precision",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-s__limited_ours/core.json",
+    "source_file_sha256": "17816cdeb9db56489c6dd9af095228c76ffbe50d2da5fb33934796015d90c2b8",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__interval__ours",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-s__limited_ours/hps.json",
+    "source_file_sha256": "513a2b9953de3972117312fc55ea8c3cb687cd6dff5869c58ff86d8883aed5c8",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__interval__ours",
+    "metric": "fd_dinov2",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-s__limited_ours/dino.json",
+    "source_file_sha256": "335ec2a4e82153856731cf806b3febf45429ebd11aee53d509bfc41baabfe010",
+    "n": 50000
+  },
+  {
+    "case": "edm2-s__interval__ours",
+    "metric": "recall",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-s__limited_ours/core.json",
+    "source_file_sha256": "17816cdeb9db56489c6dd9af095228c76ffbe50d2da5fb33934796015d90c2b8",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfg__base",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfg__base",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfg__base",
+    "metric": "precision",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_edm2-xxl/cfg_only/distribution.json",
+    "source_file_sha256": "df05eb73b23f72c2b73b448a69d3b21ef8abaca329dcf47092cbca5f3cb4220a",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfg__base",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_edm2-xxl/cfg_only/hps.json",
+    "source_file_sha256": "4adb5e544135d476b8bfa2cb305e6c2fb28e9a8b09e9f8d582b1535d8789504d",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfg__base",
+    "metric": "fd_dinov2",
+    "source_label": "model_performance_IS_FD_DINO/results/generated_50k_edm2-xxl__cfg_only.json",
+    "source_file_sha256": "2a48daa26525e20377c9dae64a49d7937324ca33606416ec7ee37d4e41bba7e6",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfg__base",
+    "metric": "recall",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_edm2-xxl/cfg_only/distribution.json",
+    "source_file_sha256": "df05eb73b23f72c2b73b448a69d3b21ef8abaca329dcf47092cbca5f3cb4220a",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfg__ours",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfg__ours",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfg__ours",
+    "metric": "precision",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_edm2-xxl/cfg_cubic_z2/distribution.json",
+    "source_file_sha256": "4a1464820a9cdf234d64480eb2d6743092fa7bc31b1e1cd67a6a559dd357ff7e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfg__ours",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_edm2-xxl/cfg_cubic_z2/hps.json",
+    "source_file_sha256": "63119571b43a693e1250f556a0a32f19af71472c7c5073a424f4a5aa2cfbc794",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfg__ours",
+    "metric": "fd_dinov2",
+    "source_label": "model_performance_IS_FD_DINO/results/generated_50k_edm2-xxl__cfg_cubic_z2.json",
+    "source_file_sha256": "10256371c42d269740c766e5255a3e306cc279ff5ec2b26ed0ffc237f72db89d",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfg__ours",
+    "metric": "recall",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_edm2-xxl/cfg_cubic_z2/distribution.json",
+    "source_file_sha256": "4a1464820a9cdf234d64480eb2d6743092fa7bc31b1e1cd67a6a559dd357ff7e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__apg__base",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__apg__base",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__apg__base",
+    "metric": "precision",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_edm2-xxl/apg_only/distribution.json",
+    "source_file_sha256": "d6a0706a0849ccdb10211b4f5817792297fe271a82133bf6ad26978b2bdd640f",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__apg__base",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_edm2-xxl/apg_only/hps.json",
+    "source_file_sha256": "c72b3796e0882db7cf2a1f0dcd0537852355403adf933290f18e71799c2dec30",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__apg__base",
+    "metric": "fd_dinov2",
+    "source_label": "model_performance_IS_FD_DINO/results/generated_50k_edm2-xxl__apg_only.json",
+    "source_file_sha256": "c73d374e296d338c036fe322f9aa92567eb7b01dd85a2217db8c48a4c4a4ee78",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__apg__base",
+    "metric": "recall",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_edm2-xxl/apg_only/distribution.json",
+    "source_file_sha256": "d6a0706a0849ccdb10211b4f5817792297fe271a82133bf6ad26978b2bdd640f",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__apg__ours",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__apg__ours",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__apg__ours",
+    "metric": "precision",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_edm2-xxl/apg_cubic_z2/distribution.json",
+    "source_file_sha256": "58dd763eb8344d273b3821158d6e2d7322d9f3770261ccc6a0bb5fa59ec39e25",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__apg__ours",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_edm2-xxl/apg_cubic_z2/hps.json",
+    "source_file_sha256": "9f4c0de62822e4d24c94bd3cc1dab8cd8743d91ef1f3d35907ee88a1a5648d40",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__apg__ours",
+    "metric": "fd_dinov2",
+    "source_label": "model_performance_IS_FD_DINO/results/generated_50k_edm2-xxl__apg_cubic_z2.json",
+    "source_file_sha256": "2657bf8af5f66bb8af0fd07c4b8da7edc9531641d242f4376496f5377e6d3d51",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__apg__ours",
+    "metric": "recall",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_edm2-xxl/apg_cubic_z2/distribution.json",
+    "source_file_sha256": "58dd763eb8344d273b3821158d6e2d7322d9f3770261ccc6a0bb5fa59ec39e25",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfgpp__base",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfgpp__base",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfgpp__base",
+    "metric": "precision",
+    "source_label": "generated_50k_edm2-xxl/cfgpp_only/metrics_50k.json",
+    "source_file_sha256": "2a4c937db8036848d9b34ab73557c37fe29e65ed3511224d62d390761a2ada6f",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfgpp__base",
+    "metric": "hpsv2_1",
+    "source_label": "generated_50k_edm2-xxl/cfgpp_only/metrics_50k.json",
+    "source_file_sha256": "2a4c937db8036848d9b34ab73557c37fe29e65ed3511224d62d390761a2ada6f",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfgpp__base",
+    "metric": "fd_dinov2",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-xxl__cfgpp_only/dino.json",
+    "source_file_sha256": "b10a45c48c4af915a89f3fc0c6a838f1b067f65b4a6ff8946c833b7292e8df53",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfgpp__base",
+    "metric": "recall",
+    "source_label": "generated_50k_edm2-xxl/cfgpp_only/metrics_50k.json",
+    "source_file_sha256": "2a4c937db8036848d9b34ab73557c37fe29e65ed3511224d62d390761a2ada6f",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfgpp__ours",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfgpp__ours",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfgpp__ours",
+    "metric": "precision",
+    "source_label": "generated_50k_edm2-xxl/cfgpp_cubic_z2/metrics_50k.json",
+    "source_file_sha256": "d9c8e7b95fbaf356fdb88e9dcd9acc12eb20e6ee1bc4c85bd1bca921c3ab8a58",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfgpp__ours",
+    "metric": "hpsv2_1",
+    "source_label": "generated_50k_edm2-xxl/cfgpp_cubic_z2/metrics_50k.json",
+    "source_file_sha256": "d9c8e7b95fbaf356fdb88e9dcd9acc12eb20e6ee1bc4c85bd1bca921c3ab8a58",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfgpp__ours",
+    "metric": "fd_dinov2",
+    "source_label": "model_performance_IS_FD_DINO/results/generated_50k_edm2-xxl__cfgpp_cubic_z2.json",
+    "source_file_sha256": "aea1699ea2d7c9f08e8e84f4f36d77cfc2a04e5490a600df9cdc84aae99e2f26",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__cfgpp__ours",
+    "metric": "recall",
+    "source_label": "generated_50k_edm2-xxl/cfgpp_cubic_z2/metrics_50k.json",
+    "source_file_sha256": "d9c8e7b95fbaf356fdb88e9dcd9acc12eb20e6ee1bc4c85bd1bca921c3ab8a58",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__interval__base",
+    "metric": "eca10",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-xxl__limited/core.json",
+    "source_file_sha256": "91b179a8fa9eb91494602db113a5340f1048dec716ac3b57a9a72aa52c51fbea",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__interval__base",
+    "metric": "hsv_saturation",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-xxl__limited/core.json",
+    "source_file_sha256": "91b179a8fa9eb91494602db113a5340f1048dec716ac3b57a9a72aa52c51fbea",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__interval__base",
+    "metric": "precision",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-xxl__limited/core.json",
+    "source_file_sha256": "91b179a8fa9eb91494602db113a5340f1048dec716ac3b57a9a72aa52c51fbea",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__interval__base",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-xxl__limited/hps.json",
+    "source_file_sha256": "475cf47e47e724c39bccec202529a3bfa28c27b336b4cfe80717015353c2fd60",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__interval__base",
+    "metric": "fd_dinov2",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-xxl__limited/dino.json",
+    "source_file_sha256": "d42fa7d47db329c3fe69d5ba4d641733b17f386004b6a7768c50117c45213e07",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__interval__base",
+    "metric": "recall",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-xxl__limited/core.json",
+    "source_file_sha256": "91b179a8fa9eb91494602db113a5340f1048dec716ac3b57a9a72aa52c51fbea",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__interval__ours",
+    "metric": "eca10",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-xxl__limited_ours/core.json",
+    "source_file_sha256": "aa24f5b333501167ad18e1f473e45b937636db314e9bf0477704e6fb08566ae1",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__interval__ours",
+    "metric": "hsv_saturation",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-xxl__limited_ours/core.json",
+    "source_file_sha256": "aa24f5b333501167ad18e1f473e45b937636db314e9bf0477704e6fb08566ae1",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__interval__ours",
+    "metric": "precision",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-xxl__limited_ours/core.json",
+    "source_file_sha256": "aa24f5b333501167ad18e1f473e45b937636db314e9bf0477704e6fb08566ae1",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__interval__ours",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-xxl__limited_ours/hps.json",
+    "source_file_sha256": "aa4e86c06f8774496f8c1d2350a1db7e24e5a0c6deca0dc03b8b6e063a3205e2",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__interval__ours",
+    "metric": "fd_dinov2",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-xxl__limited_ours/dino.json",
+    "source_file_sha256": "b463e842a13a8d5e9ff9603601bfa49b39ec12e6bb4009203ddb539d6b942834",
+    "n": 50000
+  },
+  {
+    "case": "edm2-xxl__interval__ours",
+    "metric": "recall",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/edm2-xxl__limited_ours/core.json",
+    "source_file_sha256": "aa24f5b333501167ad18e1f473e45b937636db314e9bf0477704e6fb08566ae1",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfg__base",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfg__base",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfg__base",
+    "metric": "precision",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_dit-xl2/cfg_only/distribution.json",
+    "source_file_sha256": "450ef933fe123a87a3590bb268500135373b65c9181b254343edb101c33a435c",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfg__base",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_dit-xl2/cfg_only/hps.json",
+    "source_file_sha256": "953c6d2132a2fccd34e30478f681d7d0e942cb86c3994615c5301c7aae6e1673",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfg__base",
+    "metric": "fd_dinov2",
+    "source_label": "model_performance_IS_FD_DINO/results/generated_50k_dit-xl2__cfg_only.json",
+    "source_file_sha256": "d693cd44dc2c84c921843dbc749fbe28b750fcb03b95cbe6cd973b5f42f2d6fd",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfg__base",
+    "metric": "recall",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_dit-xl2/cfg_only/distribution.json",
+    "source_file_sha256": "450ef933fe123a87a3590bb268500135373b65c9181b254343edb101c33a435c",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfg__ours",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfg__ours",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfg__ours",
+    "metric": "precision",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_dit-xl2/cfg_cubic_z2/distribution.json",
+    "source_file_sha256": "1a00a4dc56eef42ade9c8b1125000884976807be5f6dc6ca1927daca5514e19b",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfg__ours",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_dit-xl2/cfg_cubic_z2/hps.json",
+    "source_file_sha256": "3eaaf262da7885423fbffd00b329b6f104d498e9cf6a85b90b91b2f40136e98d",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfg__ours",
+    "metric": "fd_dinov2",
+    "source_label": "model_performance_IS_FD_DINO/results/generated_50k_dit-xl2__cfg_cubic_z2.json",
+    "source_file_sha256": "b9646517fa4c0f129fe76c89c6898ecd811035ed895834d6ca8a6c4b3e991dc7",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfg__ours",
+    "metric": "recall",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_dit-xl2/cfg_cubic_z2/distribution.json",
+    "source_file_sha256": "1a00a4dc56eef42ade9c8b1125000884976807be5f6dc6ca1927daca5514e19b",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__apg__base",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__apg__base",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__apg__base",
+    "metric": "precision",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_dit-xl2/apg_only/distribution.json",
+    "source_file_sha256": "13f81fd5f7d16adbb4f03601da88f716c7d19c4f10a7571f2f01776138c7eb2b",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__apg__base",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_dit-xl2/apg_only/hps.json",
+    "source_file_sha256": "81b66aa73d38f63a8fb39da81883b963a111fe18187e2c116963516dc3e8a649",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__apg__base",
+    "metric": "fd_dinov2",
+    "source_label": "model_performance_IS_FD_DINO/results/generated_50k_dit-xl2__apg_only.json",
+    "source_file_sha256": "0c0b07b8e2e92c9870e310f07af2998683597680e620e39af6e49b0c1fdf3b87",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__apg__base",
+    "metric": "recall",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_dit-xl2/apg_only/distribution.json",
+    "source_file_sha256": "13f81fd5f7d16adbb4f03601da88f716c7d19c4f10a7571f2f01776138c7eb2b",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__apg__ours",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__apg__ours",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__apg__ours",
+    "metric": "precision",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_dit-xl2/apg_cubic_z2/distribution.json",
+    "source_file_sha256": "7fb65a250f641e7e9f983157dd3cd40369176f2b91b375d9a581cc3b563a05d2",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__apg__ours",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_dit-xl2/apg_cubic_z2/hps.json",
+    "source_file_sha256": "56a9a4e800d3ca8eb29bb1392402d4292ad7536531a404ed807caa612c4f9ec8",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__apg__ours",
+    "metric": "fd_dinov2",
+    "source_label": "model_performance_IS_FD_DINO/results/generated_50k_dit-xl2__apg_cubic_z2.json",
+    "source_file_sha256": "d12501d9f2030ff10f1f4eb6ca3a8883a96171e45d6d6bfbeb4e96ee5d07675c",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__apg__ours",
+    "metric": "recall",
+    "source_label": "Linear_CFG/edm/model_performance/results/generated_50k_dit-xl2/apg_cubic_z2/distribution.json",
+    "source_file_sha256": "7fb65a250f641e7e9f983157dd3cd40369176f2b91b375d9a581cc3b563a05d2",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfgpp__base",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfgpp__base",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfgpp__base",
+    "metric": "precision",
+    "source_label": "generated_50k_dit-xl2/cfgpp_lam0p09/metrics_50k.json",
+    "source_file_sha256": "02ce727fbeefbfd7644913cbe789a9833779b16219e5dd80d1601886df942065",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfgpp__base",
+    "metric": "hpsv2_1",
+    "source_label": "generated_50k_dit-xl2/cfgpp_lam0p09/metrics_50k.json",
+    "source_file_sha256": "02ce727fbeefbfd7644913cbe789a9833779b16219e5dd80d1601886df942065",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfgpp__base",
+    "metric": "fd_dinov2",
+    "source_label": "Linear_CFG/cfgpp_lam0p09_metrics/results/cfgpp_lam0p09.json",
+    "source_file_sha256": "f7586bc014048a01adce4f6f66200c45e8a724b5b7da542fe817df6735a3338c",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfgpp__base",
+    "metric": "recall",
+    "source_label": "generated_50k_dit-xl2/cfgpp_lam0p09/metrics_50k.json",
+    "source_file_sha256": "02ce727fbeefbfd7644913cbe789a9833779b16219e5dd80d1601886df942065",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfgpp__ours",
+    "metric": "eca10",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfgpp__ours",
+    "metric": "hsv_saturation",
+    "source_label": "ECA_to_image_quality/summary.csv",
+    "source_file_sha256": "00656ece30b084849d3f3026772f0918a32b3e4e3c6562068defaf7a17a7b40e",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfgpp__ours",
+    "metric": "precision",
+    "source_label": "generated_50k_dit-xl2/cfgpp_lam0p09_cubic_z2/metrics_50k.json",
+    "source_file_sha256": "7103aedb24b3f057582381afbaecd6de009705ca0620314f9d4b1d52b2c14366",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfgpp__ours",
+    "metric": "hpsv2_1",
+    "source_label": "generated_50k_dit-xl2/cfgpp_lam0p09_cubic_z2/metrics_50k.json",
+    "source_file_sha256": "7103aedb24b3f057582381afbaecd6de009705ca0620314f9d4b1d52b2c14366",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfgpp__ours",
+    "metric": "fd_dinov2",
+    "source_label": "Linear_CFG/cfgpp_lam0p09_metrics/results/cfgpp_lam0p09_cubic_z2.json",
+    "source_file_sha256": "b25976143ab2a91a631a0e134f162a74e4f9b5d1491c47987cbc3ecf03d9a384",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__cfgpp__ours",
+    "metric": "recall",
+    "source_label": "generated_50k_dit-xl2/cfgpp_lam0p09_cubic_z2/metrics_50k.json",
+    "source_file_sha256": "7103aedb24b3f057582381afbaecd6de009705ca0620314f9d4b1d52b2c14366",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__interval__base",
+    "metric": "eca10",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/dit-xl2__limited/core.json",
+    "source_file_sha256": "9bd126d31cacf03612f0eed57eb77a1ccbda5ee433acd7e4df8bbe2cd3a2c3f7",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__interval__base",
+    "metric": "hsv_saturation",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/dit-xl2__limited/core.json",
+    "source_file_sha256": "9bd126d31cacf03612f0eed57eb77a1ccbda5ee433acd7e4df8bbe2cd3a2c3f7",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__interval__base",
+    "metric": "precision",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/dit-xl2__limited/core.json",
+    "source_file_sha256": "9bd126d31cacf03612f0eed57eb77a1ccbda5ee433acd7e4df8bbe2cd3a2c3f7",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__interval__base",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/dit-xl2__limited/hps.json",
+    "source_file_sha256": "a2e25136f3ed7afa28f48bb173ee61181970b63eeb000bc275278b78d1be10e7",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__interval__base",
+    "metric": "fd_dinov2",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/dit-xl2__limited/dino.json",
+    "source_file_sha256": "fb81069a904ebd001859b3fa055e766ad5d4ed3920946cbd251687325aea365f",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__interval__base",
+    "metric": "recall",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/dit-xl2__limited/core.json",
+    "source_file_sha256": "9bd126d31cacf03612f0eed57eb77a1ccbda5ee433acd7e4df8bbe2cd3a2c3f7",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__interval__ours",
+    "metric": "eca10",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/dit-xl2__limited_ours/core.json",
+    "source_file_sha256": "17880c7ab9252187031f69e2a3554bb7c3ce27f17b4651f2fc0254b103841b04",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__interval__ours",
+    "metric": "hsv_saturation",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/dit-xl2__limited_ours/core.json",
+    "source_file_sha256": "17880c7ab9252187031f69e2a3554bb7c3ce27f17b4651f2fc0254b103841b04",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__interval__ours",
+    "metric": "precision",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/dit-xl2__limited_ours/core.json",
+    "source_file_sha256": "17880c7ab9252187031f69e2a3554bb7c3ce27f17b4651f2fc0254b103841b04",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__interval__ours",
+    "metric": "hpsv2_1",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/dit-xl2__limited_ours/hps.json",
+    "source_file_sha256": "f80e32a620ee11c4ea5531c33ff825c0efc222e39bff90f4da3d0fea0bea71b8",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__interval__ours",
+    "metric": "fd_dinov2",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/dit-xl2__limited_ours/dino.json",
+    "source_file_sha256": "c216fb5ba48118146107a0e315c9233e30a0a461c4b81ba7415fca74bebf9356",
+    "n": 50000
+  },
+  {
+    "case": "dit-xl2__interval__ours",
+    "metric": "recall",
+    "source_label": "Linear_CFG/eval_cubic175_limited_20260925/results/dit-xl2__limited_ours/core.json",
+    "source_file_sha256": "17880c7ab9252187031f69e2a3554bb7c3ce27f17b4651f2fc0254b103841b04",
+    "n": 50000
+  }
+]

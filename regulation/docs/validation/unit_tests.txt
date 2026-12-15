@@ -1,0 +1,14 @@
+test_apg_projection_and_reset (test_protocol.ProtocolTests.test_apg_projection_and_reset) ... ok
+test_cfgpp_unconditional_renoising (test_protocol.ProtocolTests.test_cfgpp_unconditional_renoising) ... ok
+test_cubic_preserves_orthogonal_component_and_uses_normalized_dose (test_protocol.ProtocolTests.test_cubic_preserves_orthogonal_component_and_uses_normalized_dose) ... ok
+test_full_table_and_rejection_of_8k (test_protocol.ProtocolTests.test_full_table_and_rejection_of_8k) ... ok
+test_grid_and_fixed_coefficients (test_protocol.ProtocolTests.test_grid_and_fixed_coefficients) ... ok
+test_interval_boundaries (test_protocol.ProtocolTests.test_interval_boundaries) ... ok
+test_metrics_on_analytic_features (test_protocol.ProtocolTests.test_metrics_on_analytic_features) ... ok
+test_pixel_thresholds_and_averaging (test_protocol.ProtocolTests.test_pixel_thresholds_and_averaging) ... ok
+test_smoke_is_never_a_full_evaluation (test_protocol.ProtocolTests.test_smoke_is_never_a_full_evaluation) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.637s
+
+OK

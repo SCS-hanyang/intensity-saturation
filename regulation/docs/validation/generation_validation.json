@@ -1,0 +1,199 @@
+{
+  "configurations": 24,
+  "images": 24,
+  "scope": "one image per case; no full 50k regeneration",
+  "cases": [
+    {
+      "case": "edm2-s__cfg__base",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "de8877653b4bfd8e0e3f946e2f27b78c1261e44e9bad1d9ea5c2aa018abd5f17"
+    },
+    {
+      "case": "edm2-s__cfg__ours",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "8324ac2c3c84a9e175519805cb64ab1883c9b46bf418d7620024f11d198128d3"
+    },
+    {
+      "case": "edm2-s__apg__base",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "1b3eed2b9fc9f17cd3cd587653a2d633aba4afdc76692a0c75f24b2040bb5cb3"
+    },
+    {
+      "case": "edm2-s__apg__ours",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "2ef441c12a36a04382ec0f839d11be49112fd6ad4b5431682e841a9db2396d7d"
+    },
+    {
+      "case": "edm2-s__cfgpp__base",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "16bb914f0a3f19d8e026a7229393c42c983d1dab0a6fe54437e580fb6118158c"
+    },
+    {
+      "case": "edm2-s__cfgpp__ours",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "cbf4cf7852c31397f45003aa043402105aa0f409c828f21b6539a10b09053223"
+    },
+    {
+      "case": "edm2-s__interval__base",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "7163fe8391f394db31d72ead233a3a48906377076f7e5f3b2e040343ad7560ce"
+    },
+    {
+      "case": "edm2-s__interval__ours",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "8ad2ba5933b528e19ea8b5b4b5182ef2940db3e4673584956663fa2e0b123c19"
+    },
+    {
+      "case": "edm2-xxl__cfg__base",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "0bd666a69cce1e4b93712d51ac2f16051d3b17fae649dcc3d68ecc07428155f6"
+    },
+    {
+      "case": "edm2-xxl__cfg__ours",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "328947c918d63dc403973dc21fb75c7fbd701c4a03967b4139e99d70b7d6f8dd"
+    },
+    {
+      "case": "edm2-xxl__apg__base",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "2f0e2fb473929b168c434dff928c05d6ae81867da7ca76ae1a855bd21a6cee8f"
+    },
+    {
+      "case": "edm2-xxl__apg__ours",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "80b9436de3281a00920dd0e6c1769f232e07a08be7f4983f2ff248a88c8afa71"
+    },
+    {
+      "case": "edm2-xxl__cfgpp__base",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "a682e207a27c4d4fe2093ddc1f7f1d22ff7c27349d91995e7c36ee1c5f360ddb"
+    },
+    {
+      "case": "edm2-xxl__cfgpp__ours",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "2bc7fd02dc76c8ead98178c28231f613c03137fed882a3dc21dcdb47aea6f3c8"
+    },
+    {
+      "case": "edm2-xxl__interval__base",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "1853195356a8a2f694b5e38575956856d89cad559d948e8c37187e3b18c5dbc0"
+    },
+    {
+      "case": "edm2-xxl__interval__ours",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "b473e09bc67496a7096d5325b3596f065e51195e6686dd6a17cb1f09e33fc3f8"
+    },
+    {
+      "case": "dit-xl2__cfg__base",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "9cd1fde68449285c5b1be65055b1b234fdc5c8331a9efd35d0d8417f74e49df3"
+    },
+    {
+      "case": "dit-xl2__cfg__ours",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "4d7613ea11c5421c4271c73e59e8b77db9665f75ca00e441475cf40e96473753"
+    },
+    {
+      "case": "dit-xl2__apg__base",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "f8f0c7ee7def79e59eff9b1e8e280056efccc41bea574b845a240b932f5c8f3c"
+    },
+    {
+      "case": "dit-xl2__apg__ours",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "10420533fbe7691a685071f25271b1d3cc0425d7f084e3b43c897e8d78e9b87d"
+    },
+    {
+      "case": "dit-xl2__cfgpp__base",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "1286d9ec008347a2a8971fdb677f8438a0d2d665fca9ffa8ac36c1cd4a829a73"
+    },
+    {
+      "case": "dit-xl2__cfgpp__ours",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "39b7252df5f3027d13ea06c3419c2bd6ee1e411c820621239998a343ea1ae490"
+    },
+    {
+      "case": "dit-xl2__interval__base",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "2b06209b75968635cabc69f0a3673d5b2e9a982370e4b9ccdedfb764ccf25fca"
+    },
+    {
+      "case": "dit-xl2__interval__ours",
+      "n": 1,
+      "width": 512,
+      "height": 512,
+      "mode": "RGB",
+      "image_sha256": "091738222565204acad1956664099c42e95bcd627c9c5f8f1f860411a14fd9d0"
+    }
+  ]
+}

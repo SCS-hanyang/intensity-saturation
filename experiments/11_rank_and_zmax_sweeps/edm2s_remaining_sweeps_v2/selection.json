@@ -1,0 +1,53 @@
+{
+  "methods": {
+    "interval": {
+      "batch": 256,
+      "images_per_second": 3.3285916217581835,
+      "mean_png_bytes": 459247.1328125,
+      "decode_batch": 16,
+      "png_compress_level": 1,
+      "writer_workers": 4,
+      "reference_file": "/path/to/Intensity_Saturation/major/11_rank_and_zmax_sweeps/source/edm2s_remaining_sweeps/perceptual_tuning/b256/interval_pixels.pt",
+      "reference_sha256": "6da4e7083739d37e0c95ff6a9d624038f030981025fb418c5196b90760d8092b",
+      "decision": "Fastest eligible measured batch; large changes 0/128"
+    },
+    "fdg": {
+      "batch": 512,
+      "images_per_second": 1.7926938827432086,
+      "mean_png_bytes": 471058.73828125,
+      "decode_batch": 16,
+      "png_compress_level": 1,
+      "writer_workers": 4,
+      "reference_file": "/path/to/Intensity_Saturation/major/11_rank_and_zmax_sweeps/source/edm2s_remaining_sweeps/perceptual_tuning/b512/fdg_pixels.pt",
+      "reference_sha256": "aab8cdd7887bfd514c26d51c655bcdd792219de2c075e89477356f8842cbc597",
+      "decision": "Fastest eligible measured batch; large changes 0/128"
+    },
+    "epcfg": {
+      "batch": 512,
+      "images_per_second": 1.7890358941249302,
+      "mean_png_bytes": 463754.197265625,
+      "decode_batch": 16,
+      "png_compress_level": 1,
+      "writer_workers": 4,
+      "reference_file": "/path/to/Intensity_Saturation/major/11_rank_and_zmax_sweeps/source/edm2s_remaining_sweeps/perceptual_tuning/b512/epcfg_pixels.pt",
+      "reference_sha256": "8edb622a96938bf9a2752343d74ed6bda17d5c05e4a1fc2ef3413e4bded07cd6",
+      "decision": "Fastest eligible measured batch; large changes 0/128"
+    },
+    "rescale": {
+      "batch": 512,
+      "images_per_second": 1.7969064152185765,
+      "mean_png_bytes": 464333.154296875,
+      "decode_batch": 16,
+      "png_compress_level": 1,
+      "writer_workers": 4,
+      "reference_file": "/path/to/Intensity_Saturation/major/11_rank_and_zmax_sweeps/source/edm2s_remaining_sweeps/perceptual_tuning/b512/rescale_pixels.pt",
+      "reference_sha256": "778bcd8a0ffaeae15d48170aed5538ed8dbd625ffcf9eff781174efc34b2f304",
+      "decision": "Fastest eligible measured batch; large changes 2/128"
+    }
+  },
+  "hardware": "a40",
+  "protocol_sha256": "3d10e3dab7385fd17ec7b7357857b50c934c2efd82d528b50da60981a4062d39",
+  "visual_review_sha256": "6546c5affb155cf3db6b13b7db9cdf8d5aad5337bc9aed07506662154bac3ef4",
+  "generation_hours_4gpus": 98.68596846044966,
+  "note": "Generation estimate excludes evaluation, queue, prefix preparation and loading; visually validated batch sizes."
+}

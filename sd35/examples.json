@@ -1,0 +1,110 @@
+{
+  "model": "stabilityai/stable-diffusion-3.5-medium",
+  "cfg_weight": 4.5,
+  "num_steps": 40,
+  "resolution": 1024,
+  "r": 5,
+  "z_max": 1.5,
+  "examples": [
+    {
+      "index": 3892,
+      "seed": 3892,
+      "prompt": "A woman wearing a creepy  mask standing next to a child.",
+      "coco_image_id": 168883,
+      "coco_annotation_id": 50674,
+      "cfg": "examples/03892_cfg.png",
+      "cfg_ours": "examples/03892_cfg_ours.png",
+      "stored_resolution": 1024
+    },
+    {
+      "index": 5134,
+      "seed": 5134,
+      "prompt": "A person looking at a train going by.",
+      "coco_image_id": 133567,
+      "coco_annotation_id": 15514,
+      "cfg": "examples/05134_cfg.png",
+      "cfg_ours": "examples/05134_cfg_ours.png",
+      "stored_resolution": 1024
+    },
+    {
+      "index": 6052,
+      "seed": 6052,
+      "prompt": "A train with lights on traveling on train tracks.",
+      "coco_image_id": 323828,
+      "coco_annotation_id": 106601,
+      "cfg": "examples/06052_cfg.png",
+      "cfg_ours": "examples/06052_cfg_ours.png",
+      "stored_resolution": 768
+    },
+    {
+      "index": 7158,
+      "seed": 7158,
+      "prompt": "a male and female a cake and a candle",
+      "coco_image_id": 488673,
+      "coco_annotation_id": 459809,
+      "cfg": "examples/07158_cfg.png",
+      "cfg_ours": "examples/07158_cfg_ours.png",
+      "stored_resolution": 1024
+    },
+    {
+      "index": 7443,
+      "seed": 7443,
+      "prompt": "A dark skinned woman posses beneath an umbrella.",
+      "coco_image_id": 377239,
+      "coco_annotation_id": 23771,
+      "cfg": "examples/07443_cfg.png",
+      "cfg_ours": "examples/07443_cfg_ours.png",
+      "stored_resolution": 768
+    },
+    {
+      "index": 8057,
+      "seed": 8057,
+      "prompt": "A picture of a cell phone Calculator and a computer.",
+      "coco_image_id": 561366,
+      "coco_annotation_id": 117388,
+      "cfg": "examples/08057_cfg.png",
+      "cfg_ours": "examples/08057_cfg_ours.png",
+      "stored_resolution": 1024
+    },
+    {
+      "index": 10490,
+      "seed": 10490,
+      "prompt": "A crows of people standing outside of a train.",
+      "coco_image_id": 441553,
+      "coco_annotation_id": 164522,
+      "cfg": "examples/10490_cfg.png",
+      "cfg_ours": "examples/10490_cfg_ours.png",
+      "stored_resolution": 1024
+    },
+    {
+      "index": 10970,
+      "seed": 10970,
+      "prompt": "A desk containing a desktop and laptop computers.",
+      "coco_image_id": 135872,
+      "coco_annotation_id": 34171,
+      "cfg": "examples/10970_cfg.png",
+      "cfg_ours": "examples/10970_cfg_ours.png",
+      "stored_resolution": 1024
+    },
+    {
+      "index": 14552,
+      "seed": 14552,
+      "prompt": "A man with a silly look playing a game with remote controllers.",
+      "coco_image_id": 391140,
+      "coco_annotation_id": 788400,
+      "cfg": "examples/14552_cfg.png",
+      "cfg_ours": "examples/14552_cfg_ours.png",
+      "stored_resolution": 1024
+    },
+    {
+      "index": 20663,
+      "seed": 20663,
+      "prompt": "basketball players walking across a court with their coach",
+      "coco_image_id": 558114,
+      "coco_annotation_id": 168221,
+      "cfg": "examples/20663_cfg.png",
+      "cfg_ours": "examples/20663_cfg_ours.png",
+      "stored_resolution": 1024
+    }
+  ]
+}

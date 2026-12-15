@@ -1,0 +1,189 @@
+[
+ {
+  "class_idx": 429,
+  "seed": 4073,
+  "predicted_area": 0.244384765625,
+  "observed_area": 0.2373046875,
+  "precision": 0.8641358641358642,
+  "recall": 0.8899176954732511,
+  "figure": "Figure 1",
+  "class_name": "baseball",
+  "image": "examples/class_429_seed_4073.png"
+ },
+ {
+  "class_idx": 258,
+  "seed": 4073,
+  "predicted_area": 0.19970703125,
+  "observed_area": 0.2158203125,
+  "precision": 0.9523227383863081,
+  "recall": 0.8812217194570136,
+  "figure": "Figure 1",
+  "class_name": "Samoyed",
+  "image": "examples/class_258_seed_4073.png"
+ },
+ {
+  "class_idx": 408,
+  "seed": 4743,
+  "predicted_area": 0.20703125,
+  "observed_area": 0.212646484375,
+  "precision": 0.9705188679245284,
+  "recall": 0.9448909299655568,
+  "figure": "Figure 21",
+  "class_name": "amphibian",
+  "image": "examples/class_408_seed_4743.png"
+ },
+ {
+  "class_idx": 258,
+  "seed": 4743,
+  "predicted_area": 0.17626953125,
+  "observed_area": 0.201171875,
+  "precision": 0.9584487534626038,
+  "recall": 0.8398058252427184,
+  "figure": "Figure 21",
+  "class_name": "Samoyed",
+  "image": "examples/class_258_seed_4743.png"
+ },
+ {
+  "class_idx": 388,
+  "seed": 5871,
+  "predicted_area": 0.249755859375,
+  "observed_area": 0.234619140625,
+  "precision": 0.7859237536656891,
+  "recall": 0.8366285119667014,
+  "figure": "Figure 21",
+  "class_name": "giant panda",
+  "image": "examples/class_388_seed_5871.png"
+ },
+ {
+  "class_idx": 478,
+  "seed": 9426,
+  "predicted_area": 0.244873046875,
+  "observed_area": 0.231689453125,
+  "precision": 0.7896311066799602,
+  "recall": 0.8345626975763962,
+  "figure": "Figure 21",
+  "class_name": "carton",
+  "image": "examples/class_478_seed_9426.png"
+ },
+ {
+  "class_idx": 39,
+  "seed": 3003,
+  "predicted_area": 0.206787109375,
+  "observed_area": 0.256591796875,
+  "precision": 0.9846517119244392,
+  "recall": 0.7935299714557564,
+  "figure": "Figure 21",
+  "class_name": "common iguana",
+  "image": "examples/class_039_seed_3003.png"
+ },
+ {
+  "class_idx": 75,
+  "seed": 3003,
+  "predicted_area": 0.22412109375,
+  "observed_area": 0.286865234375,
+  "precision": 0.9945533769063181,
+  "recall": 0.7770212765957447,
+  "figure": "Figure 21",
+  "class_name": "black widow",
+  "image": "examples/class_075_seed_3003.png"
+ },
+ {
+  "class_idx": 392,
+  "seed": 7236,
+  "predicted_area": 0.259765625,
+  "observed_area": 0.284912109375,
+  "precision": 0.831766917293233,
+  "recall": 0.7583547557840618,
+  "figure": "Figure 21",
+  "class_name": "rock beauty",
+  "image": "examples/class_392_seed_7236.png"
+ },
+ {
+  "class_idx": 324,
+  "seed": 7156,
+  "predicted_area": 0.174072265625,
+  "observed_area": 0.22119140625,
+  "precision": 0.8709677419354839,
+  "recall": 0.6854304635761589,
+  "figure": "Figure 21",
+  "class_name": "cabbage butterfly",
+  "image": "examples/class_324_seed_7156.png"
+ },
+ {
+  "class_idx": 122,
+  "seed": 7156,
+  "predicted_area": 0.18359375,
+  "observed_area": 0.225341796875,
+  "precision": 0.8723404255319149,
+  "recall": 0.7107258938244854,
+  "figure": "Figure 21",
+  "class_name": "American lobster",
+  "image": "examples/class_122_seed_7156.png"
+ },
+ {
+  "class_idx": 54,
+  "seed": 3003,
+  "predicted_area": 0.185302734375,
+  "observed_area": 0.289794921875,
+  "precision": 0.9986824769433466,
+  "recall": 0.6385846672283066,
+  "figure": "Figure 21",
+  "class_name": "hognose snake",
+  "image": "examples/class_054_seed_3003.png"
+ },
+ {
+  "class_idx": 320,
+  "seed": 9730,
+  "predicted_area": 0.15283203125,
+  "observed_area": 0.256103515625,
+  "precision": 0.9201277955271565,
+  "recall": 0.5490943755958055,
+  "figure": "Figure 21",
+  "class_name": "damselfly",
+  "image": "examples/class_320_seed_9730.png"
+ },
+ {
+  "class_idx": 449,
+  "seed": 1164,
+  "predicted_area": 0.24365234375,
+  "observed_area": 0.27880859375,
+  "precision": 0.996993987975952,
+  "recall": 0.8712784588441331,
+  "figure": "Figure 21",
+  "class_name": "boathouse",
+  "image": "examples/class_449_seed_1164.png"
+ },
+ {
+  "class_idx": 361,
+  "seed": 7236,
+  "predicted_area": 0.3251953125,
+  "observed_area": 0.32958984375,
+  "precision": 0.8370870870870871,
+  "recall": 0.825925925925926,
+  "figure": "Figure 21",
+  "class_name": "skunk",
+  "image": "examples/class_361_seed_7236.png"
+ },
+ {
+  "class_idx": 199,
+  "seed": 4685,
+  "predicted_area": 0.236572265625,
+  "observed_area": 0.2724609375,
+  "precision": 0.9060887512899897,
+  "recall": 0.7867383512544803,
+  "figure": "Figure 21",
+  "class_name": "Scotch terrier",
+  "image": "examples/class_199_seed_4685.png"
+ },
+ {
+  "class_idx": 180,
+  "seed": 4031,
+  "predicted_area": 0.161865234375,
+  "observed_area": 0.20751953125,
+  "precision": 0.9441930618401206,
+  "recall": 0.7364705882352941,
+  "figure": "Figure 21",
+  "class_name": "American Staffordshire terrier",
+  "image": "examples/class_180_seed_4031.png"
+ }
+]

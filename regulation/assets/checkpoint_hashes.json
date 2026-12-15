@@ -1,0 +1,38 @@
+{
+  "edm2-img512-s-2147483-0.070.pkl": {
+    "": "0e3ade56c1f406b5a13f471f3956a98677f6f43321abd4993e177e2d2e9ebcdb"
+  },
+  "edm2-img512-s-uncond-2147483-0.070.pkl": {
+    "": "5bf9e331fdb8f8bfd8ae8fc101211aeefeaf0090d5bbc1898a42a563c14ae147"
+  },
+  "sd-vae-ft-mse": {
+    "config.json": "92d3dfb746fca211a2c9e019e285f8597412211728dce3c5bcf4eda0f2d62e7e",
+    "diffusion_pytorch_model.safetensors": "a1d993488569e928462932c8c38a0760b874d166399b14414135bd9c42df5815"
+  },
+  "edm2-img512-xxl-0939524-0.015.pkl": {
+    "": "359942e510224e875315e2289a9c545dc42e3d91f7b3f4b77e0c3ac4536e369c"
+  },
+  "edm2-img512-xs-uncond-2147483-0.015.pkl": {
+    "": "f4099f609d44956ec0688ea3d0d8bec49b51b228e80bfa3e881655b352a0b338"
+  },
+  "DiT-XL-2-512": {
+    "model_index.json": "685dd8124152d9126f07528b728253041c5719426458c43176bd2f96c6f39f70",
+    "scheduler/scheduler_config.json": "265b971d5a725e033ede706220f19bbdd4573804cc9b86deb470108674708742",
+    "transformer/config.json": "ae36c41953cc63bc855e2631ac122638d467b268a83f23959e08f30bfc32c2e7",
+    "transformer/diffusion_pytorch_model.bin": "b00d4be3612dd89bda715ffdcd9efe1635605f52d292ddd6f600dd0c8097517a",
+    "vae/config.json": "9e3acc1e38dfaa50d5a387ae9f25880e5b64f2d12f070fdb53985f967809ac6f",
+    "vae/diffusion_pytorch_model.bin": "4ec99ed96663e2418dba665762930f9eae8884e6b0a223fd53507931e8446eba"
+  },
+  "inception-2015-12-05.pkl": {
+    "": "a31bd1d4522101109044ec28621a5fcb591ed6115e0d58104fc013fa01ef94f7"
+  },
+  "img512.pkl": {
+    "": "8f84ee41a03d26a365bf13f55549288f239cece68b7a51a5efa9e14f6025bc16"
+  },
+  "dinov2_vitl14_pretrain.pth": {
+    "": "d5383ea8f4877b2472eb973e0fd72d557c7da5d3611bd527ceeb1d7162cbf428"
+  },
+  "HPS_v2.1_compressed.pt": {
+    "": "c57a38fb4a2f7e7c15bf00da2ea377cdf165448b4dd1052a484c215a998c9837"
+  }
+}

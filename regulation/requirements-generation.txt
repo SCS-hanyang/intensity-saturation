@@ -1,0 +1,15 @@
+# Python 3.12. Install CUDA-compatible PyTorch wheels for your platform.
+# These versions match the original CFG++ generation environment.
+torch==2.12.0
+torchvision==0.27.0
+diffusers==0.37.1
+transformers==5.9.0
+huggingface-hub==1.16.1
+numpy==2.4.6
+scipy==1.17.1
+Pillow>=11,<13
+safetensors>=0.4
+requests>=2.31
+psutil>=5.9
+tqdm>=4.66
+scikit-learn==1.8.0
