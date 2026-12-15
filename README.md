@@ -13,7 +13,7 @@ Diffusion models often produce images in which broad regions are excessively bri
 
 ## Summary
 
-**Saturation is partly decided by the initial noise.** Along the leading eigenvectors of the data covariance, the coefficient of a generated image is approximately a linear function of its value in the initial noise. These eigenvectors represent broad brightness variations, so a large initial coefficient stays large and makes a broad region too bright or too dark. Saturated regions can therefore be predicted from the initial noise, without running the network.
+**Saturation comes from large coefficients along the leading eigenvectors.** Along the leading eigenvectors of the data covariance, the coefficient of a generated image is approximately a linear function of its value in the initial noise. These eigenvectors represent broad brightness variations, so a large initial coefficient stays large and makes a broad region too bright or too dark. Saturated regions can therefore be predicted from the initial noise, without running the network.
 
 ![Intensity saturation and its linearity from the initial noise](assets/figures/fig1_saturation_and_linearity.png)
 

@@ -116,7 +116,7 @@
 
 <section>
   <h2>Finding 1</h2>
-  <h3>Saturation is partly decided by the initial noise</h3>
+  <h3>Saturation comes from large coefficients along the leading eigenvectors</h3>
   <p>The larger the eigenvalue, the more linearly the final coefficient follows the initial one, and the more closely it matches the prediction of a linear (Gaussian) denoiser. The saturated area rises sharply with the magnitude of the initial coefficient along the top eigenvector. As a result, saturated regions can be predicted directly from the initial noise without running the network.</p>
   <figure class="padded">
     <img src="static/fig1_saturation_and_linearity.png" alt="Four panels: generated samples with large dark or bright regions, a plot showing linearity rising with the eigenvalue, the same samples with predicted saturated regions in red, and saturated area as a function of the initial coefficient." width="1656" height="1152">
