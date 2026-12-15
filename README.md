@@ -3,7 +3,7 @@
 [Changsu Shin](https://github.com/SCS-hanyang), Sungyoon Lee<br>
 Hanyang University
 
-[Project page](https://scs-hanyang.github.io/Intensity_Saturation/) | Paper (link coming soon) | [Class statistics](statistics/README.md)
+[Project page](https://scs-hanyang.github.io/intensity-saturation/) | Paper (link coming soon) | [Class statistics](statistics/README.md)
 
 ![Images generated with CFG, APG and CFG++ on EDM2-XXL, without and with our regulation step](assets/figures/fig7_regulation_examples.png)
 
