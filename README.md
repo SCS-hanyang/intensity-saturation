@@ -4,7 +4,7 @@
 Hanyang University<br>
 ICLR 2027
 
-[Project page](https://scs-hanyang.github.io/intensity-saturation/) | Paper (link coming soon) | [Class statistics](statistics/README.md)
+[Project page](https://scs-hanyang.github.io/intensity-saturation/) | [Paper](https://openreview.net/forum?id=IulkmLt3Qk) | [Class statistics](statistics/README.md)
 
 ![Images generated with CFG, APG and CFG++ on EDM2-XXL, without and with our regulation step](assets/figures/fig7_regulation_examples.png)
 
@@ -95,7 +95,8 @@ See [`regulation/README.md`](regulation/README.md) for environment setup, checkp
   title   = {Understanding Intensity Saturation in Diffusion Models through Data Covariance},
   author  = {Shin, Changsu and Lee, Sungyoon},
   booktitle = {International Conference on Learning Representations (ICLR)},
-  year    = {2027}
+  year    = {2027},
+  url     = {https://openreview.net/forum?id=IulkmLt3Qk}
 }
 ```
 
