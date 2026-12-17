@@ -1,7 +1,8 @@
 # Understanding Intensity Saturation in Diffusion Models through Data Covariance
 
 [Changsu Shin](https://github.com/SCS-hanyang), Sungyoon Lee<br>
-Hanyang University
+Hanyang University<br>
+ICLR 2027
 
 [Project page](https://scs-hanyang.github.io/intensity-saturation/) | Paper (link coming soon) | [Class statistics](statistics/README.md)
 
@@ -90,11 +91,11 @@ See [`regulation/README.md`](regulation/README.md) for environment setup, checkp
 ## Citation
 
 ```bibtex
-@article{shin2026intensity,
+@inproceedings{shin2027intensity,
   title   = {Understanding Intensity Saturation in Diffusion Models through Data Covariance},
   author  = {Shin, Changsu and Lee, Sungyoon},
-  year    = {2026},
-  note    = {Preprint}
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year    = {2027}
 }
 ```
 
