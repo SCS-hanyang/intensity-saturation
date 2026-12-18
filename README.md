@@ -1,7 +1,7 @@
 # Understanding Intensity Saturation in Diffusion Models through Data Covariance
 
 [Changsu Shin](https://github.com/SCS-hanyang), Sungyoon Lee<br>
-Hanyang University<br>
+Department of Artificial Intelligence, Hanyang University<br>
 ICLR 2027
 
 [Project page](https://scs-hanyang.github.io/intensity-saturation/) | [Paper](https://openreview.net/forum?id=IulkmLt3Qk) | [Class statistics](statistics/README.md)
